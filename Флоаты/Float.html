@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Урок верстки: Float</title>
+    <link rel="stylesheet" href="laba7Float.css">
+</head>
+<body>
+
+    <div class="container">
+        <img src="mem1.jpg" alt="Картинка 1" class="img-left">
+
+        <p>
+            Egetil tringilla nibh, eu commodo arcu. Donec lacinia tempor velite sed tincidunt. 
+            Aliquam porttitor nulla purus, ve faucibus sed. Phasellus sodales, vehi ante purus lacini dui, 
+            interdum eros ut duir nullam et ipsum e massa. Duis vel ulamcor per tristique dolor risus, 
+            nec la maximus. Maecenas tempus co auctor dui efficitur in. Proin Phasellus luctus eur neque s 
+            Curabitur ipsum justo, sodale molestie ullamcorper elit. Orci penatibus et magnis dis parturient 
+            ridiclus mus. Nullam euismo malesuada. Quisque quisolor.
+        </p>
+
+        <img src="mem2.jpg" alt="Картинка 2" class="img-right">
+
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
+            Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+        </p>
+        
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+            Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.
+        </p>
+
+    </div>
+
+    <!-- ПРИМЕР 1  -->
+    <h2>Пример 1: Картинка справа</h2>
+    <div class="container">
+        <div class="box float-right">
+            <img src="mem1.jpg" alt="Картинка 2" class="img-right">
+        </div>
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elitore. Aenean a dapibus magna, ac interdum nisl. 
+            Suspendisse egetil fringilla nibh, eu commodo arcu. Donec lacinia tempor velite sed tincidunt. 
+            Aliquam porttitor nulla purus, vel vulputater ipsum faucibus sed. Phasellus sodales, lorem vel cursus 
+            vehi ante purus lacini dui, interdum fringilla massa eros ut duir. Nullam et ipsum ex. Donec ut iaculis massa. 
+            Duis vel ulamcor per dolor. Suspendisse tristique dolor risus, nec laoreet du aliquet maximus. 
+            Maecenas tempus congue arcu, si amet auctor dui efficitur in. Proin ac auctor nisi. Phasellus luctus 
+            eur neque sollicitudin rutrum. Curabitur ipsum justo, sodales in lectus non, molestie ullamcorper elit, 
+            orciro varius natoque.
+        </p>
+    </div>
+
+    <!-- ПРИМЕР 2 -->
+    <h2>Пример 2: Два блока справа</h2>
+    <div class="container">
+        <div class="box float-right">
+            <p>text 2</p>
+        </div>
+        <div class="box float-right">
+            <p>text 1</p>
+        </div>
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elitore. Aenean a dapibus magna, ac interdum nisl. 
+            Suspendisse egetil fringilla nibh, eu commodo arcu. Donec lacinia tempor velite sed tincidunt. 
+            Aliquam porttitor nulla purus, vel vulputater ipsum faucibus sed. Phasellus sodales, lorem vel cursus 
+            vehi ante purus lacini dui, interdum fringilla massa eros ut duir. Nullam et ipsum ex. Donec ut iaculis massa. 
+            Duis vel ulamcor per dolor. Suspendisse tristique dolor risus, nec laoreet du aliquet maximus. 
+            Maecenas tempus congue arcu, si amet auctor dui efficitur in. Proin ac auctor nisi. Phasellus luctus 
+            eur neque sollicitudin rutrum. Curabitur ipsum justo, sodales in lectus non, molestie ullamcorper elit.
+        </p>
+    </div>
+
+       <!-- ПРИМЕР 3 -->
+    <h2>Пример 3: Колонки с обтеканием (Слева)</h2>
+    <div class="container">
+        <div class="box float-left">
+            <p>text 1</p>
+        </div>
+        <div class="box float-left">
+            <p>text 2</p>
+        </div>
+        <div class="box float-left">
+            <p>text 3</p>
+        </div>
+        <div class="box float-left">
+            <p>text 4</p>
+        </div>
+        <div class="box float-left">
+            <p>text 5</p>
+        </div>
+        <div style="clear: both;"></div> 
+    </div>
+
+           <!-- ПРИМЕР 4 -->
+    <h2>Пример 4: Колонки с обтеканием (Справа)</h2>
+    <div class="container">
+        <div class="box float-right">
+            <p>text 1</p>
+        </div>
+        <div class="box float-right">
+            <p>text 2</p>
+        </div>
+        <div class="box float-right">
+            <p>text 3</p>
+        </div>
+        <div class="box float-right">
+            <p>text 4</p>
+        </div>
+        <div class="box float-right">
+            <p>text 5</p>
+        </div>
+        <div style="clear: both;"></div> 
+    </div>
+
+</body>
+</html>

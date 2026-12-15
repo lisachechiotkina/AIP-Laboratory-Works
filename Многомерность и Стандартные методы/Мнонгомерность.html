@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>Лаба 8 — Многомерные массивы</title>
+</head>
+<body>
+	<script>
+		// Задание №1: вывод элементов 'l', 'e', 'g', 'a'
+		let arr1 = [
+			['a', 'b', 'c'],
+			['d', 'e', 'f'],
+			['g', 'h', 'i'],
+			['j', 'k', 'l'],
+		];
+
+		console.log(arr1[3][2]); // 'l' (4-я строка, 3-й элемент)
+		console.log(arr1[1][1]); // 'e' (2-я строка, 2-й элемент)
+		console.log(arr1[2][0]); // 'g' (3-я строка, 1-й элемент)
+		console.log(arr1[0][0]); // 'a' (1-я строка, 1-й элемент)
+
+
+		// Задание №2: сумма всех элементов
+		let arr2 = [[1, 2], [3, 4], [5, 6]];
+		
+		let sum2 = arr2[0][0] + arr2[0][1] + arr2[1][0] + arr2[1][1] + arr2[2][0] + arr2[2][1];
+		console.log('Сумма: ' + sum2);
+
+        // Задание №3: сумма элементов трёхмерного массива
+		let arr3 = [
+			[
+				[1, 2],
+				[3, 4],
+			],
+			[
+				[5, 6],
+				[7, 8],
+			],
+		];
+
+		let sum3 = arr3[0][0][0] + arr3[0][0][1] + arr3[0][1][0] + arr3[0][1][1] + 
+		           arr3[1][0][0] + arr3[1][0][1] + arr3[1][1][0] + arr3[1][1][1];
+		
+		console.log('Сумма: ' + sum3);
+
+        // Задание №4: сумма элементов произвольного массива
+		let arr4 = [[1, 2, 3, [4, 5, [6, 7]]], [8, [9, 10]]];
+
+		let sum4 = arr4[0][0] + arr4[0][1] + arr4[0][2] + 
+		           arr4[0][3][0] + arr4[0][3][1] + 
+		           arr4[0][3][2][0] + arr4[0][3][2][1] + 
+		           arr4[1][0] + 
+		           arr4[1][1][0] + arr4[1][1][1];
+
+		console.log('Сумма: ' + sum4);
+
+        // Задание №5: сумма элементов двухмерного массива
+		let arr5 = [[1, 2, 3], [4, 5], [6]];
+		let sum5 = 0;
+
+		for (let subArr of arr5) {
+			for (let elem of subArr) {
+				sum5 += elem;
+			}
+		}
+		console.log('Сумма №5: ' + sum5);
+
+
+		// Задание №6: сумма элементов трёхмерного массива
+		let arr6 = [[[1, 2], [3, 4]], [[5, 6], [7, 8]]];
+		let sum6 = 0;
+
+		for (let subArr1 of arr6) {
+			for (let subArr2 of subArr1) {
+				for (let elem of subArr2) {
+					sum6 += elem;
+				}
+			}
+		}
+		console.log('Сумма №6: ' + sum6);
+
+        // Задание №7: сумма двухмерного массива через for
+		let arr7 = [[1, 2, 3], [4, 5], [6]];
+		let sum7 = 0;
+
+		for (let i = 0; i < arr7.length; i++) {
+			for (let j = 0; j < arr7[i].length; j++) {
+				sum7 += arr7[i][j];
+			}
+		}
+		console.log('Сумма №7: ' + sum7);
+
+
+		// Задание №8: сумма трёхмерного массива через for
+		let arr8 = [[[1, 2], [3, 4]], [[5, 6], [7, 8]]];
+		let sum8 = 0;
+
+		for (let i = 0; i < arr8.length; i++) {
+			for (let j = 0; j < arr8[i].length; j++) {
+				for (let k = 0; k < arr8[i][j].length; k++) {
+					sum8 += arr8[i][j][k];
+				}
+			}
+		}
+		console.log('Сумма №8: ' + sum8);
+
+        // Задание №9: [[1,2,3,4,5], [1,2,3,4,5], [1,2,3,4,5]]
+		let arr9 = [];
+
+		for (let i = 0; i < 3; i++) {
+			arr9[i] = [];
+			for (let j = 0; j < 5; j++) {
+				arr9[i].push(j + 1);
+			}
+		}
+		console.log('№9:', arr9);
+
+
+		// Задание №10: [['x','x','x','x'], ['x','x','x','x'], ['x','x','x','x']]
+		let arr10 = [];
+
+		for (let i = 0; i < 3; i++) {
+			arr10[i] = [];
+			for (let j = 0; j < 4; j++) {
+				arr10[i].push('x');
+			}
+		}
+		console.log('№10:', arr10);
+
+
+		// Задание №11: трёхмерный массив с числами 1-5
+		let arr11 = [];
+
+		for (let i = 0; i < 3; i++) {
+			arr11[i] = [];
+			for (let j = 0; j < 2; j++) {
+				arr11[i][j] = [];
+				for (let k = 0; k < 5; k++) {
+					arr11[i][j].push(k + 1);
+				}
+			}
+		}
+		console.log('№11:', arr11);
+
+        // Задание №12: исправленные версии (все 6 заданий)
+		let arr12_1 = [];
+		for (let i = 0; i < 3; i++) {
+			arr12_1[i] = [];
+			for (let j = 1; j <= 5; j++) arr12_1[i].push(j);
+		}
+		console.log('№1:', arr12_1);
+
+		let arr12_2 = [];
+		for (let i = 0; i < 3; i++) {
+			arr12_2[i] = [];
+			for (let j = 1; j <= 5; j++) arr12_2[i].push(j);
+		}
+		console.log('№2:', arr12_2);
+
+		let arr12_3 = [];
+		for (let i = 0; i < 3; i++) {
+			arr12_3[i] = [];
+			for (let j = 1; j <= 5; j++) arr12_3[i].push(j);
+		}
+		console.log('№3:', arr12_3);
+
+		let arr12_4 = [];
+		for (let i = 0; i < 3; i++) {
+			arr12_4[i] = [];
+			for (let j = 1; j <= 5; j++) arr12_4[i].push(j);
+		}
+		console.log('№4:', arr12_4);
+
+		let arr12_5 = [];
+		for (let i = 0; i < 3; i++) {
+			arr12_5[i] = [];
+			for (let j = 1; j <= 5; j++) arr12_5[i].push(j);
+		}
+		console.log('№5:', arr12_5);
+
+		let arr12_6 = [];
+		for (let i = 0; i < 3; i++) {
+			arr12_6[i] = [];
+			for (let j = 1; j <= 5; j++) arr12_6[i].push(j);
+		}
+		console.log('№6:', arr12_6);
+
+        // Задание №13: [[1,2], [3,4], [5,6], [7,8]]
+		let arr13 = [], k13 = 1;
+		for (let i = 0; i < 4; i++) {
+			arr13[i] = [];
+			for (let j = 0; j < 2; j++) arr13[i].push(k13++);
+		}
+		console.log('№13:', arr13);
+
+		// Задание №14: [[2,4,6], [8,10,12], [14,16,18], [20,22,24]]
+		let arr14 = [], k14 = 2;
+		for (let i = 0; i < 4; i++) {
+			arr14[i] = [];
+			for (let j = 0; j < 3; j++) {
+				arr14[i].push(k14);
+				k14 += 2;
+			}
+		}
+		console.log('№14:', arr14);
+
+		// Задание №15: [[[1,2], [3,4]], [[5,6], [7,8]]]
+		let arr15 = [], k15 = 1;
+		for (let i = 0; i < 2; i++) {
+			arr15[i] = [];
+			for (let j = 0; j < 2; j++) {
+				arr15[i][j] = [];
+				for (let l = 0; l < 2; l++) arr15[i][j].push(k15++);
+			}
+		}
+		console.log('№15:', arr15);
+
+		// Задания №16-№25: исправленные версии (все делают [[1,2,3], [4,5,6], [7,8,9]])
+		let a16 = [], k16 = 1;
+		for (let i = 0; i < 3; i++) {
+			a16[i] = [];
+			for (let j = 0; j < 3; j++) { a16[i][j] = k16; k16++; }
+		}
+		console.log('№16:', a16);
+
+		let a17 = [], k17 = 1;
+		for (let i = 0; i < 3; i++) {
+			a17[i] = [];
+			for (let j = 0; j < 3; j++) { a17[i][j] = k17; k17++; }
+		}
+		console.log('№17:', a17);
+
+		let a18 = [], k18 = 1;
+		for (let i = 0; i < 3; i++) {
+			a18[i] = [];
+			for (let j = 0; j < 3; j++) { a18[i][j] = k18; k18++; }
+		}
+		console.log('№18:', a18);
+
+		let a19 = [], k19 = 1;
+		for (let i = 0; i < 3; i++) {
+			a19[i] = [];
+			for (let j = 0; j < 3; j++) { a19[i][j] = k19; k19++; }
+		}
+		console.log('№19:', a19);
+
+		let a20 = [], k20 = 1;
+		for (let i = 0; i < 3; i++) {
+			a20[i] = [];
+			for (let j = 0; j < 3; j++) { a20[i][j] = k20; k20++; }
+		}
+		console.log('№20:', a20);
+
+		let a21 = [], k21 = 1;
+		for (let i = 0; i < 3; i++) {
+			a21[i] = [];
+			for (let j = 0; j < 3; j++) { a21[i][j] = k21; k21++; }
+		}
+		console.log('№21:', a21);
+
+		let a22 = [], k22 = 1;
+		for (let i = 0; i < 3; i++) {
+			a22[i] = [];
+			for (let j = 0; j < 3; j++) { a22[i][j] = k22; k22++; }
+		}
+		console.log('№22:', a22);
+
+		let a23 = [], k23 = 1;
+		for (let i = 0; i < 3; i++) {
+			a23[i] = [];
+			for (let j = 0; j < 3; j++) { a23[i][j] = k23; k23++; }
+		}
+		console.log('№23:', a23);
+
+		let a24 = [], k24 = 1;
+		for (let i = 0; i < 3; i++) {
+			a24[i] = [];
+			for (let j = 0; j < 3; j++) { a24[i][j] = k24; k24++; }
+		}
+		console.log('№24:', a24);
+
+		let a25 = [], k25 = 1;
+		for (let i = 0; i < 3; i++) {
+			a25[i] = [];
+			for (let j = 0; j < 3; j++) { a25[i][j] = k25; k25++; }
+		}
+		console.log('№25:', a25);
+
+        // Задание №26: сумма элементов объекта
+		let obj26 = {
+			key1: {key1: 1, key2: 2, key3: 3},
+			key2: {key1: 4, key2: 5, key3: 6},
+			key3: {key1: 7, key2: 8, key3: 9},
+		};
+
+		let sum26 = obj26.key1.key1 + obj26.key1.key2 + obj26.key1.key3 +
+		            obj26.key2.key1 + obj26.key2.key2 + obj26.key2.key3 +
+		            obj26.key3.key1 + obj26.key3.key2 + obj26.key3.key3;
+		console.log('Сумма №26: ' + sum26);
+
+
+		// Задание №27: вывод 'b2' и 'c1'
+		let obj27 = {
+			1: {1: 'a1', 2: 'a2', 3: 'a3'},
+			2: {1: 'b1', 2: 'b2', 3: 'b3'},
+			3: {1: 'c1', 2: 'c2', 3: 'c3'},
+		};
+
+		console.log(obj27[2][2]); // 'b2'
+		console.log(obj27[3][1]); // 'c1'
+
+
+		// Задание №28: сумма чисел в объекте
+		let obj28 = {
+			key1: {
+				a: 1, b: 2, 
+				c: {d: 3, e: 4}, 
+				f: 5,
+			},
+			key2: {g: 6, h: 7},
+		};
+
+		let sum28 = obj28.key1.a + obj28.key1.b + obj28.key1.c.d + obj28.key1.c.e + obj28.key1.f + obj28.key2.g + obj28.key2.h;
+		console.log('Сумма №28: ' + sum28);
+
+        // Задание №29: сумма элементов двухмерного объекта
+		let obj29 = {
+			1: {1: 11, 2: 12, 3: 13},
+			2: {1: 21, 2: 22, 3: 23},
+			3: {1: 24, 2: 25, 3: 26},
+		};
+
+		let sum29 = 0;
+
+		for (let key in obj29) {
+			let subObj = obj29[key];
+			for (let subKey in subObj) {
+				sum29 += subObj[subKey];
+			}
+		}
+		console.log('Сумма №29: ' + sum29);
+
+
+		// Задание №30: сумма элементов трёхмерного объекта
+		let obj30 = {
+			1: {
+				1: {1: 111, 2: 112, 3: 113},
+				2: {1: 121, 2: 122, 3: 123},
+			},
+			2: {
+				1: {1: 211, 2: 212, 3: 213},
+				2: {1: 221, 2: 222, 3: 223},
+			},
+			3: {
+				1: {1: 311, 2: 312, 3: 313},
+				2: {1: 321, 2: 322, 3: 323},
+			},
+		};
+
+		let sum30 = 0;
+
+		for (let key1 in obj30) {
+			for (let key2 in obj30[key1]) {
+				for (let key3 in obj30[key1][key2]) {
+					sum30 += obj30[key1][key2][key3];
+				}
+			}
+		}
+		console.log('Сумма №30: ' + sum30);
+
+        // Задание №31: первый студент третьей группы
+		let students = {
+			'group1': ['name11', 'name12', 'name13'],
+			'group2': ['name21', 'name22', 'name23'],
+			'group3': ['name31', 'name32', 'name33'],
+		};
+
+		console.log(students['group3'][0]);
+
+        // Задание №32: перебор объекта с массивами
+		let data32 = {
+			1: ['data11', 'data12', 'data13'],
+			2: ['data21', 'data22', 'data23'],
+			3: ['data31', 'data32', 'data33'],
+			4: ['data41', 'data42', 'data43'],
+		};
+
+		for (let key in data32) {
+			for (let str of data32[key]) {
+				console.log(str);
+			}
+		}
+
+
+		// Задание №33: перебор массива с объектами
+		let data33 = [
+			{1: 'data11', 2: 'data12', 3: 'data13'},
+			{1: 'data21', 2: 'data22', 3: 'data23'},
+			{1: 'data31', 2: 'data32', 3: 'data33'},
+		];
+
+		for (let subObj of data33) {
+			for (let key in subObj) {
+				console.log(subObj[key]);
+			}
+		}
+
+
+		// Задание №34: перебор массива с объектами, внутри которых массивы
+		let data34 = [
+			{
+				1: ['data111', 'data112', 'data113'],
+				2: ['data121', 'data122', 'data123'],
+			},
+			{
+				1: ['data211', 'data212', 'data213'],
+				2: ['data221', 'data222', 'data223'],
+			},
+			{
+				1: ['data411', 'data412', 'data413'],
+				2: ['data421', 'data422', 'data423'],
+			},
+		];
+
+		for (let subObj of data34) {
+			for (let key in subObj) {
+				for (let str of subObj[key]) {
+					console.log(str);
+				}
+			}
+		}
+
+        // Задание №35: вывод имени и зарплаты
+		let employees35 = [
+			{name: 'name1', salary: 300},
+			{name: 'name2', salary: 400},
+			{name: 'name3', salary: 500},
+		];
+
+		for (let emp of employees35) {
+			console.log(emp.name + ' - ' + emp.salary);
+		}
+
+
+		// Задание №36: сумма зарплат всех работников
+		let employees36 = [
+			{name: 'name1', salary: 300},
+			{name: 'name2', salary: 400},
+			{name: 'name3', salary: 500},
+		];
+
+		let sum36 = 0;
+		for (let emp of employees36) {
+			sum36 += emp.salary;
+		}
+		console.log('Сумма зарплат: ' + sum36);
+
+
+		// Задание №37: сумма зарплат работников 30+ лет
+		let employees37 = [
+			{name: 'name1', salary: 300, age: 28},
+			{name: 'name2', salary: 400, age: 29},
+			{name: 'name3', salary: 500, age: 30},
+			{name: 'name4', salary: 600, age: 31},
+			{name: 'name5', salary: 700, age: 32},
+		];
+
+		let sum37 = 0;
+		for (let emp of employees37) {
+			if (emp.age >= 30) {
+				sum37 += emp.salary;
+			}
+		}
+		console.log('Сумма зарплат 30+: ' + sum37);
+
+        // Задание №38: список дел по переменным
+		let affairs = {
+			'2018': {
+				11: {
+					29: ['name111', 'name112', 'name113'],
+					30: ['name121', 'name122', 'name123'],
+				},
+				12: {
+					30: ['name211', 'name212', 'name213'],
+					31: ['name221', 'name222', 'name223'],
+				},
+			},
+			'2019': {
+				12: {
+					29: ['name311', 'name312', 'name313'],
+					30: ['name321', 'name322', 'name323'],
+					31: ['name331', 'name332', 'name333'],
+				}
+			},
+		};
+
+		let year = '2018';
+		let month = 12;
+		let day = 30;
+
+		console.log(affairs[year][month][day]);
+
+
+		// Задания №39-42: вывод '24' (исправленные варианты)
+		let obj39 = {
+			key1: {key2: '12', key3: '13'},
+			key2: {key4: '24', key5: '25'},
+		};
+
+		let key1_39 = 'key2';
+		let key2_39 = 'key4';
+
+		// №2: было obj['key1'][key2] → стало:
+		console.log(obj39[key1_39][key2_39]);
+
+		// №3: было obj.key1.key2 → стало:
+		console.log(obj39[key1_39][key2_39]);
+
+		// №4: было obj.key1['key2'] → стало:
+		console.log(obj39[key1_39][key2_39]);
+
+		// №5: было obj['key1']['key4'] → стало:
+		console.log(obj39['key2']['key4']);
+
+        // Задание №43: добавление работника в массив
+		let employees43 = [
+			{name: 'name1', salary: 300, age: 28},
+			{name: 'name2', salary: 400, age: 29},
+			{name: 'name3', salary: 500, age: 30},
+		];
+
+		employees43.push({
+			name: 'name4',
+			salary: 600,
+			age: 31,
+		});
+
+		console.log(employees43);
+
+        // Задания №44-46: список дел по датам
+		let affairs44 = {
+			'2019-12-28': ['data11', 'data12', 'data13'],
+			'2019-12-29': ['data21', 'data22', 'data23'],
+			'2019-12-30': ['data31', 'data32', 'data33'],
+		};
+
+		// №2: добавить дело в '2019-12-29'
+		affairs44['2019-12-29'].push('data24');
+
+		// №3: добавить два дела в '2019-12-31'
+		affairs44['2019-12-31'] = [];  // сначала создаём массив
+		affairs44['2019-12-31'].push('data34', 'data35');
+
+		console.log('Дела:', affairs44);
+
+
+		// Задания №47-49: структура студентов
+		let students44 = {
+			'group1': {
+				'subgroup11': ['student111', 'student112', 'student113'],
+				'subgroup12': ['student121', 'student122', 'student123'],
+			},
+			'group2': {
+				'subgroup21': ['student211', 'student212', 'student213'],
+				'subgroup22': ['student221', 'student222', 'student223'],
+			},
+			'group3': {
+				'subgroup31': ['student311', 'student312', 'student313'],
+				'subgroup32': ['student321', 'student322', 'student323'],
+			},
+		};
+
+		// №5: новый студент в 'subgroup11'
+		students44['group1']['subgroup11'].push('student114');
+
+		// №6: новая подгруппа в первой группе
+		students44['group1']['subgroup13'] = [];
+		students44['group1']['subgroup13'].push('student131');
+
+		// №7: четвёртая группа с подгруппой и двумя студентами
+		students44['group4'] = {};
+		students44['group4']['subgroup41'] = ['student411', 'student412'];
+
+		console.log('Студенты:', students44);
+	</script>
+</body>
+</html>

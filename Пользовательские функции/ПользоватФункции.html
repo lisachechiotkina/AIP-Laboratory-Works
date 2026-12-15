@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Лаба 9 - Пользовательские функции</title>
+</head>
+<body>
+<script>
+
+    // Задание №1: функция, выводящая в консоль ваше имя
+    function printMyName() {
+        console.log('Мое имя: Лиза');
+    }
+
+    printMyName();
+
+    // Задание №2: функция, выводящая сумму чисел от 1 до 100
+    function printSum1to100() {
+        let sum = 0;
+        
+        for (let i = 1; i <= 100; i++) {
+            sum = sum + i; 
+        }
+        
+        console.log('Сумма чисел от 1 до 100: ' + sum);
+    }
+
+    printSum1to100();
+
+    // Задание №3: функция, которая принимает число и выводит в консоль куб этого числа
+    function printCube(num) {
+    console.log('Куб числа: ' + (num * num * num));
+    }
+
+    printCube(3); 
+
+   // Задание №4: функция, проверяющая число на положительность/отрицательность
+    function checkNumberSign(num) {
+    if (num >= 0) {
+        console.log('+++');
+    } else {
+        console.log('---');
+    }
+    }
+
+    checkNumberSign(5);  
+    checkNumberSign(-2); 
+
+    // Задание №5: функция, которая параметрами принимает 3 числа и выводит в консоль сумму этих чисел
+    function printSumOfThree(a, b, c) {
+    console.log('Сумма трех чисел: ' + (a + b + c));
+    }
+    printSumOfThree(1, 2, 3);
+
+    // Задание №6: функция func, принимает 3 числа и выводит их сумму
+    function funcSum3(num1, num2, num3) {
+    console.log('Сумма переменных: ' + (num1 + num2 + num3));
+    }
+
+    let param1 = 1;
+    let param2 = 2;
+    let param3 = 3;
+    funcSum3(param1, param2, param3);
+
+    // Задание №7: функция возвращает куб числа, найти куб 3 и записать в res
+    function getCube(num) {
+    return num * num * num;
+    }
+
+    let resCube = getCube(3);
+    console.log(resCube);
+
+    // Задание №8: функция возвращает квадратный корень, найти корень 3 и 4, просуммировать и вывести
+    function getSqrt(num) {
+    return Math.sqrt(num);
+    }
+
+    let sqrt3 = getSqrt(3);
+    let sqrt4 = getSqrt(4);
+    console.log('Сумма корней 3 и 4: ' + (sqrt3 + sqrt4));
+
+    // Задание №9: используя готовые функции sqrt и round, найти корень из 2 и округлить до 3 знаков
+    function sqrt(num) {
+    return Math.sqrt(num);
+    }
+
+    function round(num) {
+    return
+    num.toFixed(3);
+    }
+
+    console.log('Корень из 2, округленный: ' + round(sqrt(2)));
+
+    // Задание №10: используя функции sqrt и sum, найти сумму корней чисел 2, 3 и 4
+    function sum(num1, num2, num3) {
+    return num1 + num2 + num3;
+    }
+
+    let resSumSqrt = sum(sqrt(2), sqrt(3), sqrt(4));
+    console.log(resSumSqrt);
+
+
+    // Задание №11: модифицировать предыдущую задачу, чтобы res округлялся до 3 знаков
+    let resRounded = round(resSumSqrt);
+    console.log('Округленная сумма корней: ' + resRounded);
+
+
+    // Задание №12: объяснить и исправить ошибку в коде
+
+    function funcFix(num) {
+    let sum = 0;
+    for (let i = 1; i <= num; i++) {
+        sum += i;
+    }
+    return sum; // return должен быть ПОСЛЕ цикла
+    }
+
+    console.log('Исправленная функция (сумма до 5): ' + funcFix(5));
+
+
+    // Задание №13: делить число на 2, пока не станет меньше 10, вернуть количество итераций
+    function divideUntilLessThan10(num) {
+    let count = 0;
+    while (num >= 10) {
+         num = num / 2;
+        count++;
+    }
+    return count;
+    }
+
+    console.log('Итераций для числа 100: ' + divideUntilLessThan10(100));
+
+
+    // Задание №14: переписать функцию в сокращенной форме (тернарный оператор)
+    function funcShort1(num1, num2) {
+        return (num1 > 0 && num2 > 0) ? num1 * num2 : num1 - num2;
+    }
+    console.log('Результат сокращенной функции: ' + funcShort1(3, 4));
+
+
+    // Задание №15: проверить, все ли элементы массива четные
+    function areAllEven(arr) {
+        for (let i = 0; i < arr.length; i++) {
+            if (arr[i] % 2 !== 0) {
+                return false;
+            }
+        }
+        return true;
+    }
+    console.log('Все четные? ' + areAllEven([2, 4, 6, 8])); // true
+
+
+    // Задание №16: проверить, все ли цифры числа нечетные
+    function areDigitsOdd(num) {
+        let str = String(num); // Превращаем число в строку
+        for (let i = 0; i < str.length; i++) {
+            if (Number(str[i]) % 2 === 0) {
+                return false;
+            }
+        }
+        return true;
+    }
+    console.log('Все цифры нечетные? ' + areDigitsOdd(13579)); 
+
+
+    // Задание №17: проверить, есть ли в массиве два одинаковых элемента подряд
+    function hasAdjacentDuplicates(arr) {
+        for (let i = 0; i < arr.length - 1; i++) {
+            if (arr[i] === arr[i + 1]) {
+                return true;
+            }
+        }
+        return false;
+    }
+    console.log('Есть повторы подряд? ' + hasAdjacentDuplicates([1, 2, 3, 3, 4])); 
+
+    // Задание №18: переписать функцию в сокращенной форме (первая на скрине)
+    function funcShort2(a, b) {
+        return a == b;
+    }
+
+    // Задание №19: переписать функцию в сокращенной форме (вторая на скрине)
+    function funcShort3(a, b) {
+        return a != b;
+    }
+
+    // БЛОК: Советы по созданию функций (Поиск недостатков)
+
+    // Задание №20: найти недостатки и исправить
+    function getAverage(arr) {
+        let res = 0;
+        for (let elem of arr) {
+            res += elem;
+        }
+        return res / arr.length;
+    }
+
+    // Задание №21: найти недостатки и исправить
+    function getRatioOfSums(arr1, arr2) {
+        let res1 = 0;
+        for (let elem of arr1) { 
+            res1 += elem;
+        }
+
+        let res2 = 0;
+        for (let elem of arr2) { 
+            res2 += elem;
+        }
+
+        return res1 / res2;
+    }
+
+    // Задание №22: найти недостатки и исправить
+    function getProduct(arr) {
+        let res = 1; 
+        for (let elem of arr) {
+            res *= elem;
+        }
+        return res;
+    }
+
+    // БЛОК: Поиск ошибок в коде с функциями
+
+    // Задание №23: Код должен найти сумму результатов работы двух функций
+    function func1_fixed() {
+        return 3; 
+    }
+    function func2_fixed() {
+        return 5; 
+    }
+    console.log('Сумма результатов функций: ' + (func1_fixed() + func2_fixed()));
+
+    // Задание №24: Код должен найти сумму элементов массива
+    function sumFixed1(arr) {
+        let res = 0;
+        for (let elem of arr) {
+            res += elem;
+        }
+        return res; 
+    }
+    console.log('Сумма массива (исправлено): ' + sumFixed1([1, 2, 3, 4, 5]));
+
+    // Задание №25: Код должен найти сумму, но ничего не выводит
+    let arr25 = [1, 2, 3, 4, 5];
+    function func25(arr) {
+        let res = 0;
+        for (let elem of arr) {
+            res += elem;
+        }
+        console.log('Результат из функции 25: ' + res);
+    }
+    func25(arr25); 
+
+    // Задание №26: Код должен найти сумму результатов работы двух функций
+    function func1_26() { return 3; }
+    function func2_26() { return 5; }
+    console.log('Сумма функций 26: ' + (func1_26() + func2_26())); 
+
+    // Задание №27: Код должен найти сумму элементов массива
+    function sum27(arr) {
+        let total = 0; 
+        for (let elem of arr) {
+            total += elem;
+        }
+        return total; 
+    }
+    let result27 = sum27([1, 2, 3, 4, 5]);
+    console.log('Сумма массива 27: ' + result27);
+
+    // Задание №28: Код должен найти сумму элементов массива
+    function sum28(arr) {
+        let sum = 0;
+        for (let elem of arr) {
+            sum += elem;
+        }
+        return sum; 
+    }
+    let res28 = sum28([1, 2, 3, 4, 5]);
+    console.log('Сумма массива 28: ' + res28);
+
+    // Задание №29: Функция добавляет ноль к числу от 1 до 9, а числа больше 9 возвращает без изменений
+    
+    function addZero(num) {
+        if (num <= 9) {
+            return '0' + num;
+        } else {
+            return num; 
+        }
+    }
+    console.log('Добавление нуля (5): ' + addZero(5));
+    console.log('Добавление нуля (15): ' + addZero(15));
+
+    // Задание №30: Код должен найти сумму элементов массива
+
+    let arr30 = [1, 2, 3, 4, 5];
+    let res30 = sum30(arr30); 
+    console.log('Сумма массива 30: ' + res30);
+
+    function sum30(arr) {
+        let res = 0;
+        for (let elem of arr) {
+            res += elem;
+        }
+        return res;
+    }
+
+    // Задание №31: Код должен найти сумму цифр числа
+
+    let num31 = 12345;
+    let res31 = getDigitsSum(num31);
+    console.log('Сумма цифр числа 31: ' + res31);
+
+    function getDigitsSum(num) {
+        let arr = String(num).split(''); 
+        let sum = 0;
+        for (let elem of arr) {
+            sum += Number(elem); 
+        }
+        return sum;
+    }
+   
+    // БЛОК: Практика на функции JavaScript
+
+    // Задание №32: функция принимает число и возвращает массив его делителей
+    function getDivisors(num) {
+        let divisors = [];
+        for (let i = 1; i <= num; i++) {
+            if (num % i === 0) {
+                divisors.push(i);
+            }
+        }
+        return divisors;
+    }
+    console.log('Делители числа 12: ' + getDivisors(12));
+
+    // Задание №33: функция принимает два числа и возвращает массив их общих делителей
+    function getCommonDivisors(num1, num2) {
+        let common = [];
+        let min = Math.min(num1, num2); 
+        for (let i = 1; i <= min; i++) {
+            if (num1 % i === 0 && num2 % i === 0) {
+                common.push(i);
+            }
+        }
+        return common;
+    }
+    console.log('Общие делители 12 и 18: ' + getCommonDivisors(12, 18));
+
+    // Задание №34: функция принимает число и возвращает сумму его цифр
+    function getDigitsSum(num) {
+        let sum = 0;
+        let str = String(num); 
+        for (let i = 0; i < str.length; i++) {
+            sum += Number(str[i]); 
+        }
+        return sum;
+    }
+    console.log('Сумма цифр числа 123: ' + getDigitsSum(123));
+
+    // Задание №35: функция возвращает текущий день недели словом
+    function getCurrentDay() {
+        let days = ['Вс', 'Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб'];
+        let today = new Date(); 
+        return days[today.getDay()];
+    }
+    console.log('Сегодня: ' + getCurrentDay());
+
+    // Задание №36: функция принимает дату и возвращает день недели словом
+    function getDayOfWeek(date) {
+        let days = ['Вс', 'Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб'];
+        return days[date.getDay()];
+    }
+    let someDate = new Date(2026, 10, 1); 
+    console.log('День недели для даты: ' + getDayOfWeek(someDate));
+
+    // Задание №37: функция принимает секунды и возвращает количество суток
+    function getDaysFromSeconds(seconds) {
+        return Math.floor(seconds / (60 * 60 * 24)); // Math.floor округляет вниз до целого
+    }
+    console.log('Суток в 172800 секундах: ' + getDaysFromSeconds(172800)); // 2
+
+    // Задание №38: функция принимает год и проверяет, високосный он или нет
+    function isLeapYear(year) {
+        if ((year % 4 === 0 && year % 100 !== 0) || year % 400 === 0) {
+            return true;
+        }
+        return false;
+    }
+    console.log('2024 високосный? ' + isLeapYear(2024)); // true
+    console.log('2023 високосный? ' + isLeapYear(2023)); // false
+
+    // Задание №39: функция принимает число и проверяет, простое оно или нет
+    function isPrime(num) {
+        if (num <= 1) return false; 
+        for (let i = 2; i <= Math.sqrt(num); i++) {
+            if (num % i === 0) {
+                return false; 
+            }
+        }
+        return true;
+    }
+    console.log('7 простое? ' + isPrime(7)); // true
+    console.log('10 простое? ' + isPrime(10)); // false
+
+</script>
+</body>
+</html>

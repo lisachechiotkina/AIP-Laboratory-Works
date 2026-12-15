@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Стилизация</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="Стилизация.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>Стилизация</h1>
+
+        <section>
+            <h2>Стилизация через атрибут style</h2>
+            <div class="example" id="size-example">Размеры и граница блока</div>
+            <button type="button" id="size-button">Задать размеры и границу</button>
+        </section>
+
+        <section>
+            <h2>Стилизация свойств с дефисом</h2>
+            <div class="example" id="text-example">Текст внутри блока</div>
+            <button type="button" id="text-button">Изменить вид текста и блока</button>
+        </section>
+
+        <section>
+            <h2>Исключение при стилизации элементов</h2>
+            <ul class="example-list" id="float-example">
+                <li>Первый элемент</li>
+                <li>Второй элемент</li>
+                <li>Третий элемент</li>
+            </ul>
+            <button type="button" id="float-button">Применить float: left</button>
+        </section>
+
+        <section id="add-styles">
+            <h2>Стилизация через CSS классы</h2>
+            <p>Имя класса <code>colored</code> описывает назначение класса. Конкретный цвет можно изменить в CSS, сохранив имя класса в JavaScript.</p>
+            <p class="example">Абзац для форматирования</p>
+            <div class="controls">
+                <button type="button" data-style="crossed-out">Перечеркнуть</button>
+                <button type="button" data-style="bold">Сделать жирным</button>
+                <button type="button" data-style="red">Сделать красным</button>
+            </div>
+        </section>
+
+        <section id="toggle-styles">
+            <h2>Преимущество стилизации с помощью CSS классов</h2>
+            <p class="example">Повторное нажатие отменяет выбранное форматирование.</p>
+            <div class="controls">
+                <button type="button" data-style="crossed-out" aria-pressed="false">Перечеркнуть</button>
+                <button type="button" data-style="bold" aria-pressed="false">Сделать жирным</button>
+                <button type="button" data-style="red" aria-pressed="false">Сделать красным</button>
+            </div>
+        </section>
+
+        <section>
+            <h2>Применение стилизации</h2>
+            <button type="button" id="visibility-button" aria-controls="visibility-example" aria-expanded="false">Показать блок</button>
+            <div class="example" id="visibility-example">Блок можно снова скрыть той же кнопкой.</div>
+        </section>
+    </main>
+</body>
+</html>

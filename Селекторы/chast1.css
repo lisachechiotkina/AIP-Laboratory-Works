@@ -1,0 +1,258 @@
+.task1 h1, .task1 h2, .task1 h3 {
+	text-align: center;
+}
+
+.task2 h1, .task2 h2, .task2 h3 {
+	text-align: center;
+	color: red;
+}
+.task2 h3 {
+	font-size: 16px;
+}
+
+.task3 ul li i {
+	color: red;
+}
+.task3 p i {
+	color: green;
+}
+
+.task4 p b i {
+	color: red;
+}
+
+.task5 li > b {
+	color: red;
+}
+
+.task6 .odd {
+	color: red;
+}
+.task6 .eve {
+	color: green;
+}
+
+.task7 .eee {
+	color: red;
+}
+
+.task8 .xxx {
+	font-size: 30px;
+}
+.task9 .red {
+	color: red;
+}
+.task9 .green {
+	color: green;
+}
+.task9 .blue {
+	color: blue;
+}
+
+.task10 .red {
+	color: red;
+}
+.task10 .green {
+	color: green;
+}
+.task11 .eee {
+	font-size: 20px;
+}
+.task11 .zzz {
+	font-size: 30px;
+}
+.task11 .eee, .task11 .zzz {
+	line-height: 1.5;
+	font-family: Arial;
+}
+
+.task12 .eee {
+	font-size: 20px;
+}
+.task12 .zzz {
+	font-size: 30px;
+}
+.task12 .ggg {
+	font-size: 35px;
+}
+.task12 .eee, .task12 .zzz, .task12 .ggg {
+	text-align: center;
+	font-family: Arial;
+}
+.task13 h2.header {
+	font-size: 40px;
+}
+.task13 h3.header {
+	font-size: 30px;
+}
+.task14 .eee i {
+	color: red;
+}
+.task15 .eee .bbb {
+	color: red;
+}
+.task15 .eee h2 {
+	color: red;
+}
+.task15 .eee h2.bbb {
+	color: red;
+}
+.task15 .eee h3.bbb {
+	color: red;
+}
+.task15 .eee p.bbb {
+	color: red;
+}
+.task15 .eee .bbb .kkk {
+	color: red;
+}
+.task16 p.bbb {
+	color: red;
+}
+.task16 p .bbb {
+	color: red;
+}
+.task16 .eee p.bbb {
+	color: red;
+}
+.task16 .eee p .bbb {
+	color: red;
+}
+.task17 .success {
+	color: green;
+}
+.task17 .error {
+	color: red;
+}
+.task17 .large {
+	font-size: 30px;
+}
+.task17 .small {
+	font-size: 20px;
+}
+
+.task18 .bold {
+	font-weight: bold;
+}
+.task18 .italic {
+	font-style: italic;
+}
+.task18 .red {
+	color: red;
+}
+.task19 #elem1 {
+	color: red;
+}
+.task19 #elem2 {
+	color: green;
+}
+.task19 #elem3 {
+	color: blue;
+}
+.task20 #block {
+	color: red;
+}
+.task20 .text {
+	font-family: Arial;
+}
+.task21 #elem1 h2 {
+	color: red;
+}
+.task21 #elem2 .text {
+	color: red;
+}
+.task21 #elem3 p.text {
+	color: red;
+}
+.task21 #elem4 li.text {
+	color: red;
+}
+.task22 .eee.zzz.ccc {
+	color: red;
+}
+.task23 .bbb.zzz {
+	color: red;
+}
+.task23 h2.bbb.zzz {
+	color: red;
+}
+.task23 #elem1.bbb {
+	color: red;
+}
+.task23 #elem2.bbb.zzz {
+	color: red;
+}
+.task23 h2#elem3.bbb {
+	color: red;
+}
+.task24 h2.zzz {
+	color: red;
+}
+.task24 h2 .zzz {
+	color: red;
+}
+.task24 .bbb.zzz {
+	color: red;
+}
+.task24 .bbb .zzz {
+	color: red;
+}
+.task24 .bbb.zzz.xxx {
+	color: red;
+}
+.task24 .bbb .zzz.xxx {
+	color: red;
+}
+.task24 .bbb.zzz .xxx {
+	color: red;
+}
+.task24 .bbb .zzz .xxx {
+	color: red;
+}
+.task24 #elem1.bbb {
+	color: red;
+}
+.task24 #elem2 .bbb {
+	color: red;
+}
+.task25 #block h1, .task25 #block h2 {
+	text-align: center;
+}
+
+.task26 #block h1, .task26 #block h2 {
+	text-align: center;
+}
+.task26 #block h1 {
+	font-size: 30px;
+}
+.task26 #block h2 {
+	font-size: 20px;
+}
+.task27 #block h1, .task27 #block h2, .task27 #block h3 {
+	text-align: center;
+}
+.task27 #block h2 {
+	color: blue;
+}
+.task27 #block h3 {
+	font-size: 16px;
+	color: red;
+}
+
+.task28 #block h1.eee, .task28 #block h2.zzz {
+	text-align: center;
+}
+.task28 #block h1.eee {
+	font-size: 30px;
+}
+.task28 #block h2.zzz {
+	font-size: 20px;
+}
+
+.task29 .xxx .kkk, .task29 .eee h2.zzz, .task29 #eee h2 {
+	text-align: center;
+}
+
+.task30 .eee h2.zzz, .task30 .xxx {
+	text-align: center;
+}

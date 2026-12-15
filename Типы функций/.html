@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<title>Лаба 10 — Функции</title>
+</head>
+<body>
+	<script>
+		// Задание №1: Исходный код функции и ее результат
+		function func() {
+			return '!';
+		}
+		console.log(func());
+		console.log(func);
+
+		// Задание №2: Функция как переменная
+		function func2() {
+			return 'Привет';
+		}
+		console.log(func2());
+		console.log(func2);
+		func2 = 123;
+		console.log(func2);
+
+		// Задание №3: Запись функции в другую переменную
+		function func1() {
+			return 3;
+		}
+		let copyFunc = func1;
+		console.log(copyFunc() + func1());
+
+		// Задание №4: Присваивание функций в переменные
+		let func3 = function() {
+			return 1;
+		};
+		let func4 = function() {
+			return 2;
+		};
+		console.log(func3() + func4());
+
+		// Задание №5: Разница объявлений функции
+		func5();
+		function func5() {
+			console.log('Function Declaration работает');
+		}
+		try {
+			func6();
+			let func6 = function() {
+				console.log('Function Expression работает');
+			};
+		} catch (e) {
+			console.log('Function Expression не работает до объявления!');
+		}
+
+		// Задание №6: Точка с запятой при объявлении функций
+		let func7 = function() {console.log('!')};
+		let func8 = function() {
+			console.log('!')
+		};
+		function func9() {
+			console.log('!')
+		}
+
+		// Задание №7: Массив с анонимными функциями
+		let arrFunc = [
+			function() { return 1; },
+			function() { return 2; },
+			function() { return 3; }
+		];
+		console.log(arrFunc[2]());
+		console.log(arrFunc[0]() + arrFunc[1]() + arrFunc[2]());
+		for (let f of arrFunc) {
+			console.log(f());
+		}
+
+		// Задание №8: Объект с анонимными функциями
+		let objFunc = {
+			func1: function() { return 1; },
+			func2: function() { return 2; },
+			func3: function() { return 3; }
+		};
+		console.log(objFunc.func1() + objFunc.func2() + objFunc.func3());
+		for (let key in objFunc) {
+			console.log(objFunc[key]());
+		}
+
+		// Задание №9: Применение объекта с функциями
+		let math = {
+			getSum: function(arr) {
+				let sum = 0;
+				for (let elem of arr) {
+					sum += elem;
+				}
+				return sum;
+			},
+			getSumSquares: function(arr) {
+				let sum = 0;
+				for (let elem of arr) {
+					sum += elem * elem;
+				}
+				return sum;
+			},
+			getSumCubes: function(arr) {
+				let sum = 0;
+				for (let elem of arr) {
+					sum += elem * elem * elem;
+				}
+				return sum;
+			}
+		};
+
+		let numbers = [1, 2, 3];
+		console.log(math.getSum(numbers));
+		console.log(math.getSumSquares(numbers));
+		console.log(math.getSumCubes(numbers));
+	</script>
+</body>
+</html>

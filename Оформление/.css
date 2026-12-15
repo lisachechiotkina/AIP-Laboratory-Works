@@ -1,0 +1,169 @@
+div {
+	margin-bottom: 20px;
+}
+#elem1 {
+	width: 200px;
+	height: 200px;
+	background-color: rgb(126, 141, 227);
+}
+
+#elem2 {
+	width: 280px;
+	height: 200px;
+	color: white;
+	background-color: #5be095;
+	text-align: center;
+	font-size: 30px;
+}
+#elem3 {
+	width: 300px;
+	height: 200px;
+	border-width: 5px;
+	border-style: solid;
+	border-color: blue;
+}
+#elem4 {
+	width: 300px;
+	height: 200px;
+	border-width: 5px;
+	border-style: dotted;
+	border-color: red;
+}
+#elem5 {
+	width: 300px;
+	height: 200px;
+	border-width: 2px;
+	border-style: dashed;
+	border-color: orange;
+}
+#elem6 {
+	width: 300px;
+	height: 200px;
+	border-width: 10px;
+	border-style: double;
+	border-color: blue;
+}
+#elem7 {
+	width: 300px;
+	height: 200px;
+	border: 1px solid red;
+}
+
+#elem8 {
+	width: 300px;
+	height: 200px;
+	border: 2px dotted blue;
+}
+
+#elem9 {
+	width: 300px;
+	height: 200px;
+	border: 3px dashed green;
+}
+
+#elem10 {
+	width: 300px;
+	height: 200px;
+	border: 5px double orange;
+}
+#elem11 {
+	width: 300px;
+	height: 200px;
+	border-top: 3px solid blue;
+	border-right: 3px solid green;
+	border-bottom: 3px solid red;
+	border-left: 3px solid orange;
+}
+
+#elem12 {
+	width: 300px;
+	height: 200px;
+	border-top: 1px solid blue;
+	border-right: 2px dashed green;
+	border-bottom: 1px solid blue;
+	border-left: 3px solid red;
+}
+#elem13 {
+	width: 200px;
+	height: 200px;
+	border: 1px solid green;
+	border-radius: 30px;
+}
+#elem14 {
+	width: 200px;
+	height: 200px;
+	background-color: #5ee494;
+	border-radius: 30px;
+}
+#elem15 {
+	width: 200px;
+	height: 200px;
+	border: 1px solid green;
+	border-radius: 50%;
+}
+#elem16 {
+	width: 200px;
+	height: 200px;
+	border: 1px solid green;
+	border-radius: 10px 30px 50px 70px;
+}
+#elem17 {
+	width: 200px;
+	height: 200px;
+	border: 1px solid green;
+	border-radius: 10px 30px;
+}
+#elem18 {
+	width: 200px;
+	height: 200px;
+	border: 1px solid green;
+	border-radius: 10px 30px 20px;
+}
+#elem19 {
+	width: 100px;
+	height: 100px;
+	border: 1px solid green;
+	border-radius: 50%;
+}
+/*body {
+	background-image: url("bg.png");
+} */
+
+#elem20 {
+	width: 400px;
+	height: 200px;
+	border: 1px solid black;
+	background-image: url("bg.png");
+	background-repeat: repeat-x;
+    background-size: 60% 40%;
+}
+
+#elem21 {
+	width: 400px;
+	height: 200px;
+	border: 1px solid black;
+	background-image: url("bg.png");
+	background-repeat: repeat-y;
+    background-size: 30% 70%;
+}
+#elem22 {
+	list-style-type: square;
+}
+#elem23 {
+	list-style-type: circle;
+}
+#elem24 {
+	list-style-type: none;
+}
+#elem25 {
+	list-style-type: lower-alpha;
+}
+#elem26 {
+	list-style-type: upper-alpha;
+}
+#elem27 {
+	list-style-type: lower-greek;
+}
+#elem28 {
+	list-style-type: decimal-leading-zero;
+}

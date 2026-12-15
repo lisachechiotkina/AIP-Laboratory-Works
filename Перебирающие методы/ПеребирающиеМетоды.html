@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<title>Методы map, forEach, filter, every, some задания</title>
+</head>
+<body>
+	<script>
+		// №1 (map) квадратный корень из каждого элемента
+		let numsForSqrt = [4, 9, 16, 25, 36];
+
+		let sqrtArr = numsForSqrt.map(function (item) {
+			return Math.sqrt(item);
+		});
+
+		console.log('№1 (map): Квадратный корень', sqrtArr);
+
+		// №2 (map) добавить '!' в конец каждой строки
+		let stringsForExclaim = ['hello', 'world', 'map', 'js'];
+
+		let exclaimArr = stringsForExclaim.map(function (item) {
+			return item + '!';
+		});
+
+		console.log('№2 (map): Добавление "!"', exclaimArr);
+
+		// №3 (map) перевернуть символы каждой строки в обратном порядке
+		let stringsForReverse = ['abc', 'hello', 'javascript', 'map'];
+
+		let reversedArr = stringsForReverse.map(function (item) {
+			return item.split('').reverse().join('');
+		});
+
+		console.log('№3 (map): Переворот строк', reversedArr);
+
+		// №4 (map) ['123','456','789'] -> [[1,2,3],[4,5,6],[7,8,9]]
+		let stringDigits = ['123', '456', '789'];
+
+		let digitArrays = stringDigits.map(function (item) {
+			return item.split('').map(function (ch) {
+				return Number(ch);
+			});
+		});
+
+		console.log('№4 (map): Строки в массивы цифр', digitArrays);
+
+		// №5 (map) элемент умножить на его порядковый номер (индекс)
+		let numsForIndex = [10, 20, 30, 40, 50];
+
+		let multipliedByIndex = numsForIndex.map(function (item, index) {
+			return item * index;
+		});
+
+		console.log('№5 (map): Элемент × индекс', multipliedByIndex);
+
+		// №1 (forEach) сумма квадратов элементов массива
+		let numsForSquares = [1, 2, 3, 4, 5];
+		let sumOfSquares = 0;
+
+		numsForSquares.forEach(function (item) {
+			sumOfSquares += item * item;
+		});
+
+		console.log('№1 (forEach): Сумма квадратов', sumOfSquares);
+
+		// №1 (filter) оставить только положительные числа
+		let numsForPositive = [-3, 5, -1, 0, 8, -7, 2];
+
+		let positiveArr = numsForPositive.filter(function (item) {
+			return item > 0;
+		});
+
+		console.log('№1 (filter): Только положительные', positiveArr);
+
+		// №2 (filter) оставить только отрицательные числа
+		let numsForNegative = [-3, 5, -1, 0, 8, -7, 2];
+
+		let negativeArr = numsForNegative.filter(function (item) {
+			return item < 0;
+		});
+
+		console.log('№2 (filter): Только отрицательные', negativeArr);
+
+		// №3 (filter) оставить числа больше 0, но меньше 10
+		let numsForRange = [-5, 3, 12, 0, 7, 9, 15, 10, 1];
+
+		let rangeArr = numsForRange.filter(function (item) {
+			return item > 0 && item < 10;
+		});
+
+		console.log('№3 (filter): 0 < число < 10', rangeArr);
+
+		// №4 (filter) оставить строки длиной больше 5 символов
+		let stringsForLength = ['js', 'javascript', 'map', 'filter', 'html', 'css'];
+
+		let longStringsArr = stringsForLength.filter(function (item) {
+			return item.length > 5;
+		});
+
+		console.log('№4 (filter): Длина больше 5', longStringsArr);
+
+		// №5 (filter) оставить числа, где число × индекс < 30
+		let numsForProduct = [10, 20, 5, 3, 40, 1];
+
+		let productArr = numsForProduct.filter(function (item, index) {
+			return item * index < 30;
+		});
+
+		console.log('№5 (filter): Элемент × индекс < 30', productArr);
+
+		// №6 (filter) оставить только обычные элементы (не подмассивы)
+		let mixedArr = [1, 2, [3, 4], 5, [6, 7]];
+
+		let plainArr = mixedArr.filter(function (item) {
+			return !Array.isArray(item);
+		});
+
+		console.log('№6 (filter): Только обычные элементы', plainArr);
+
+		// №1 (every) проверить, что все элементы больше нуля
+		let numsForAllPositive = [1, 2, 3, 4, 5];
+
+		let allPositiveCheck = numsForAllPositive.every(function (item) {
+			if (item > 0) {
+				return true;
+			} else {
+				return false;
+			}
+		});
+
+		console.log('№1 (every): Все элементы > 0', allPositiveCheck);
+
+		// №2 (every) проверить, что элемент × индекс < 30 для всех
+		let numsForEveryProduct = [1, 2, 3, 4, 5];
+
+		let everyProductCheck = numsForEveryProduct.every(function (item, index) {
+			if (item * index < 30) {
+				return true;
+			} else {
+				return false;
+			}
+		});
+
+		console.log('№2 (every): Все (элемент × индекс) < 30', everyProductCheck);
+
+		// №1 (some) есть ли хотя бы одно число больше нуля
+		let numsForSomePositive = [-5, -2, 0, 3, -8];
+
+		let somePositiveCheck = numsForSomePositive.some(function (item) {
+			return item > 0;
+		});
+
+		console.log('№1 (some): Есть число > 0', somePositiveCheck);
+
+		// №2 (some) хотя бы для одного элемента (элемент × индекс) > 30
+		let numsForSomeProduct = [1, 2, 3, 4, 5, 10];
+
+		let someProductCheck = numsForSomeProduct.some(function (item, index) {
+			return item * index > 30;
+		});
+
+		console.log('№2 (some): Есть (элемент × индекс) > 30', someProductCheck);
+	</script>
+</body>
+</html>

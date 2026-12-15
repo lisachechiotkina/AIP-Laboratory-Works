@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>Лаба 6 — JavaScript. Практика</title>
+</head>
+<body>
+	<script>
+		// Задание №1: пора года
+		let month = 5;
+		if (month == 12 || month == 1 || month == 2) {
+			console.log('Зима');
+		} else if (month >= 3 && month <= 5) {
+			console.log('Весна');
+		} else if (month >= 6 && month <= 8) {
+			console.log('Лето');
+		} else if (month >= 9 && month <= 11) {
+			console.log('Осень');
+		} else {
+			console.log('Неверный месяц');
+		}
+
+		// Задание №2: первый символ 'a'
+		let str56 = 'apple';
+		if (str56[0] === 'a') {
+			console.log('первый символ — a');
+		} else {
+			console.log('первый символ НЕ a');
+		}
+
+		// Задание №3: первая цифра 1, 2 или 3
+		let num57 = 12345;
+		let first57 = String(num57)[0];
+		if (first57 == 1 || first57 == 2 || first57 == 3) {
+			console.log('первая цифра 1, 2 или 3');
+		} else {
+			console.log('первая цифра не 1, 2 и не 3');
+		}
+
+		// Задание №4: сумма цифр трёхзначного числа
+		let num58 = 123;
+		let sum58 = Number(String(num58)[0]) + Number(String(num58)[1]) + Number(String(num58)[2]);
+		console.log('Сумма цифр: ' + sum58);
+
+		// Задание №5: сумма первых трёх = сумме вторых трёх
+		let num59 = 123033;
+		let str59 = String(num59);
+		let sum59a = Number(str59[0]) + Number(str59[1]) + Number(str59[2]);
+		let sum59b = Number(str59[3]) + Number(str59[4]) + Number(str59[5]);
+
+		if (sum59a == sum59b) {
+			console.log('суммы равны');
+		} else {
+			console.log('суммы не равны');
+		}
+	</script>
+</body>
+</html>

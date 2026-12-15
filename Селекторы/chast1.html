@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>Лаба 3 — Часть 1 Селекторы</title>
+	<link rel="stylesheet" href="laba3.css">
+</head>
+<body>
+
+	<h2>1. Группировка селекторов</h2>
+	<div class="task1">
+		<h1>Заголовок h1</h1>
+		<h2>Заголовок h2</h2>
+		<h3>Заголовок h3</h3>
+	</div>
+
+	<div class="task2">
+		<h1>Заголовок h1</h1>
+		<h2>Заголовок h2</h2>
+		<h3>Заголовок h3</h3>
+	</div>
+
+	<h2>2. Селектор потомков</h2>
+	<div class="task3">
+		<ul>
+			<li>text <i>italic</i></li>
+			<li>text <i>italic</i></li>
+			<li>text <i>italic</i></li>
+			<li>text <i>italic</i></li>
+		</ul>
+
+		<p>
+			paragraph text <i>italic</i>
+		</p>
+		<p>
+			paragraph text <i>italic</i>
+		</p>
+	</div>
+
+	<div class="task4">
+		<p>
+			paragraph text <b><i>bold italic</i></b>
+		</p>
+		<p>
+			paragraph text <i>italic</i>
+		</p>
+	</div>
+
+	<h2>3. Дочерний селектор</h2>
+	<div class="task5">
+		<ul>
+			<li>
+				<i>italic</i>
+				<b>bold</b>
+				<b><i>bold italic</i></b>
+			</li>
+			<li>
+				<i>italic</i>
+				<b>bold</b>
+				<b><i>bold italic</i></b>
+			</li>
+		</ul>
+	</div>
+
+	<h2>4. Классы элементов</h2>
+	<div class="task6">
+		<ul>
+			<li class="odd">text</li>
+			<li class="eve">text</li>
+			<li class="odd">text</li>
+			<li class="eve">text</li>
+			<li class="odd">text</li>
+			<li class="eve">text</li>
+		</ul>
+	</div>
+
+	<div class="task7">
+		<h2 class="eee">Title</h2>
+		<p class="eee">
+			paragraph
+		</p>
+		<p class="eee">
+			paragraph
+		</p>
+		<p>
+			paragraph without class
+		</p>
+
+		<ul class="eee">
+			<li>text</li>
+			<li>text</li>
+			<li>text</li>
+			<li>text</li>
+			<li>text</li>
+		</ul>
+	</div>
+
+	<h2>5. Тег span</h2>
+	<div class="task8">
+		<p>
+			Lorem ipsum <span class="xxx">dolor sit</span> amet.
+		</p>
+		<p>
+			<span class="xxx">Lorem ipsum</span> dolor sit amet.
+		</p>
+	</div>
+<h2>6. Тег div для группировки</h2>
+<div class="task9">
+	<div class="red">
+		<h2>Title</h2>
+		<p>text</p>
+		<p>text</p>
+	</div>
+	<div class="green">
+		<h2>Title</h2>
+		<p>text</p>
+		<p>text</p>
+		<p>text</p>
+	</div>
+	<div class="blue">
+		<h2>Title</h2>
+		<p>text</p>
+		<p>text</p>
+		<p>text</p>
+		<p>text</p>
+	</div>
+</div>
+
+<div class="task10">
+	<div class="red">
+		<h2>Title</h2>
+		<p>text</p>
+		<p>text</p>
+	</div>
+	<div class="green">
+		<h2>Title</h2>
+		<p>text</p>
+		<p>text</p>
+	</div>
+	<div class="red">
+		<h2>Title</h2>
+		<p>text</p>
+		<p>text</p>
+	</div>
+	<div class="green">
+		<h2>Title</h2>
+		<p>text</p>
+		<p>text</p>
+	</div>
+</div>
+
+<h2>7. Группировка классов</h2>
+<div class="task11">
+	<p class="eee">paragraph with class eee</p>
+	<p class="zzz">paragraph with class zzz</p>
+</div>
+
+<div class="task12">
+	<p class="eee">paragraph with class eee</p>
+	<p class="zzz">paragraph with class zzz</p>
+	<p class="ggg">paragraph with class ggg</p>
+</div>
+
+<h2>8. Тег с заданным классом</h2>
+<div class="task13">
+	<h2 class="header">text</h2>
+	<h2 class="header">text</h2>
+	<h3 class="header">text</h3>
+	<h3 class="header">text</h3>
+</div>
+
+<h2>9. Селектор потомков и классы</h2>
+<div class="task14">
+	<p class="eee">
+		text <i>italic</i>
+	</p>
+	<p class="eee">
+		text <i>italic</i>
+	</p>
+	<div class="eee">
+		text <i>italic</i>
+	</div>
+	<div class="eee">
+		text <i>italic</i>
+	</div>
+</div>
+
+<h2>10. Сложные комбинации селектора потомков и классов</h2>
+<div class="task15">
+	<div class="eee">
+		<p class="bbb">text</p>
+	</div>
+
+	<div class="eee">
+		<h2>Title</h2>
+	</div>
+
+	<div class="eee">
+		<h2 class="bbb">Title</h2>
+	</div>
+
+	<div class="eee">
+		<h3 class="bbb">Title</h3>
+	</div>
+
+	<div class="eee">
+		<p class="bbb">text</p>
+	</div>
+
+	<div class="eee">
+		<div class="bbb">
+			<p class="kkk">text</p>
+		</div>
+	</div>
+</div>
+
+<h2>11. Ошибка новичков в селекторе потомков</h2>
+<div class="task16">
+	<p class="bbb">text</p>
+
+	<p>
+		text <span class="bbb">text</span>
+	</p>
+
+	<div class="eee">
+		<p class="bbb">text</p>
+	</div>
+
+	<div class="eee">
+		<p>
+			text <span class="bbb">text</span>
+		</p>
+	</div>
+</div>
+
+<h2>12. Элемент с несколькими классами</h2>
+<div class="task17">
+	<p class="success large">text 1</p>
+	<p class="error small">text 2</p>
+	<p class="error large">text 3</p>
+	<p class="success small">text 4</p>
+</div>
+
+<div class="task18">
+	<p class="bold italic red">text</p>
+</div>
+
+<h2>13. Выбор элемента по id</h2>
+<div class="task19">
+	<div id="elem1">
+		<h2>Title</h2>
+		<p>text</p>
+		<p>text</p>
+	</div>
+	<div id="elem2">
+		<h2>Title</h2>
+		<p>text</p>
+		<p>text</p>
+	</div>
+	<div id="elem3">
+		<h2>Title</h2>
+		<p>text</p>
+		<p>text</p>
+	</div>
+</div>
+
+<h2>14. Селектор по id и классы</h2>
+<div class="task20">
+	<div id="block" class="text">
+		<p>text</p>
+		<p>text</p>
+		<p>text</p>
+	</div>
+	<div class="text">
+		<p>text</p>
+		<p>text</p>
+		<p>text</p>
+	</div>
+</div>
+
+<h2>15. Использование id в CSS</h2>
+<div class="task21">
+	<div id="elem1">
+		<h2>Choose</h2>
+		<p>---</p>
+		<h2>Choose</h2>
+		<p>---</p>
+	</div>
+
+	<h2>Do not +++</h2>
+	<p>---</p>
+
+	<div id="elem2">
+		<p class="text">+++</p>
+		<p class="text">+++</p>
+
+		<ul>
+			<li class="text">+++</li>
+			<li class="text">+++</li>
+			<li class="text">+++</li>
+			<li>---</li>
+			<li>---</li>
+		</ul>
+	</div>
+
+	<p class="text">---</p>
+
+	<div id="elem3">
+		<p class="text">+++</p>
+		<p class="text">+++</p>
+
+		<ul>
+			<li class="text">---</li>
+			<li class="text">---</li>
+			<li class="text">---</li>
+			<li>---</li>
+			<li>---</li>
+		</ul>
+	</div>
+
+	<p class="text">---</p>
+
+	<div id="elem4">
+		<p class="text">---</p>
+		<p class="text">---</p>
+
+		<ul>
+			<li class="text">+++</li>
+			<li class="text">+++</li>
+			<li class="text">+++</li>
+			<li>---</li>
+			<li>---</li>
+		</ul>
+	</div>
+
+	<p class="text">---</p>
+</div>
+
+<h2>16. Выбор элемента по нескольким классам</h2>
+<div class="task22">
+	<p class="eee">
+		This is a paragraph with text.
+	</p>
+	<p class="zzz">
+		This is a paragraph with text.
+	</p>
+	<p class="ccc">
+		This is a paragraph with text.
+	</p>
+	<p class="eee zzz ccc">
+		This is a paragraph with text.
+	</p>
+</div>
+
+<h2>17. Несколько селекторов слитно</h2>
+<div class="task23">
+	<p class="bbb zzz">text</p>
+
+	<h2 class="bbb zzz">Title</h2>
+
+	<div id="elem1" class="bbb">text</div>
+
+	<div id="elem2" class="bbb zzz">text</div>
+
+	<h2 id="elem3" class="bbb">Title</h2>
+</div>
+
+<h2>18. Ошибка при использовании нескольких селекторов</h2>
+<div class="task24">
+	<h2 class="zzz">Title</h2>
+
+	<h2>
+		<span class="zzz">text</span>
+	</h2>
+
+	<p class="bbb zzz">text</p>
+
+	<div class="bbb">
+		<p class="zzz">text</p>
+	</div>
+
+	<p class="bbb zzz xxx">text</p>
+
+	<div class="bbb">
+		<p class="zzz xxx">text</p>
+	</div>
+
+	<div class="bbb zzz">
+		<p class="xxx">text</p>
+	</div>
+
+	<div class="bbb">
+		<div class="zzz">
+			<p class="xxx">text</p>
+		</div>
+	</div>
+
+	<div id="elem1" class="bbb">text</div>
+
+	<div id="elem2">
+		<p class="bbb">text</p>
+	</div>
+</div>
+
+<h2>19. Группировка сложных селекторов</h2>
+<div class="task25">
+	<div id="block">
+		<h1>Title h1</h1>
+		<h2>Title h2</h2>
+	</div>
+</div>
+
+<div class="task26">
+	<div id="block">
+		<h1>Title h1</h1>
+		<h2>Title h2</h2>
+	</div>
+</div>
+
+<h2>20. Ошибка при группировке сложных селекторов</h2>
+<div class="task27">
+	<div id="block">
+		<h1>Title h1</h1>
+		<h2>Title h2</h2>
+		<h3>Title h3</h3>
+	</div>
+</div>
+
+<div class="task28">
+	<div id="block">
+		<h1 class="eee">Title h1</h1>
+		<h2 class="zzz">Title h2</h2>
+	</div>
+</div>
+
+<div class="task29">
+	<div class="xxx">
+		<p class="kkk">text</p>
+	</div>
+	<div class="eee">
+		<h2 class="zzz">Title</h2>
+	</div>
+	<div id="eee">
+		<h2>Title</h2>
+	</div>
+</div>
+
+<div class="task30">
+	<div class="eee">
+		<h2 class="zzz">Title</h2>
+	</div>
+	<p class="xxx">text</p>
+</div>
+
+
+</body>
+</html>

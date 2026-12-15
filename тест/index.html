@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Тарифы</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 40px;
+        }
+
+        .tariffs {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border: 2px solid #ccc;
+            border-radius: 15px;
+            width: 250px;
+            padding: 25px;
+        }
+
+        .price {
+            color: #007bff;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            margin: 15px;
+        }
+
+        a {
+            display: inline-block;
+            background: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+
+        a:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Тарифы</h1>
+
+    <div class="tariffs">
+
+        <div class="card">
+            <h2>Базовый</h2>
+            <p class="price">1000 ₽/месяц</p>
+            <ul>
+                <li>1 пользователь</li>
+                <li>5 ГБ хранилища</li>
+                <li>Базовая поддержка</li>
+                <li>Доступ к основным функциям</li>
+            </ul>
+            <a href="#">Выбрать</a>
+        </div>
+
+        <div class="card">
+            <h2>Стандарт</h2>
+            <p class="price">2000 ₽/месяц</p>
+            <ul>
+                <li>5 пользователей</li>
+                <li>20 ГБ хранилища</li>
+                <li>Приоритетная поддержка</li>
+                <li>Дополнительные функции</li>
+            </ul>
+            <a href="#">Выбрать</a>
+        </div>
+
+        <div class="card">
+            <h2>Премиум</h2>
+            <p class="price">3000 ₽/месяц</p>
+            <ul>
+                <li>Неограниченное число пользователей</li>
+                <li>100 ГБ хранилища</li>
+                <li>Круглосуточная поддержка</li>
+                <li>Полный доступ ко всем функциям</li>
+            </ul>
+            <a href="#">Выбрать</a>
+        </div>
+
+    </div>
+
+</body>
+</html>

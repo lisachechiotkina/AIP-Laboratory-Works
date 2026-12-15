@@ -1,0 +1,443 @@
+[id^="parent-"] { 
+  border: 2px solid #696989;
+  padding: 10px;
+  margin-bottom: 20px; 
+  width: 600px;
+}
+
+[id^="parent-"] > div {
+  padding: 10px;
+  border: 1px solid #696989;
+}
+
+/* Задание 1: Просто грид-контейнер */
+#parent-1 {
+  display: grid;
+}
+
+/* Задание 2: Два столбца по 200px */
+#parent-2 {
+  display: grid;
+  grid-template-columns: 200px 200px;
+}
+
+/* Задание 3: Три столбца по 150px */
+#parent-3 {
+  display: grid;
+  grid-template-columns: 150px 150px 150px;
+}
+
+/* Задание 4: Три столбца (100px, 150px, 200px) */
+#parent-4 {
+  display: grid;
+  grid-template-columns: 100px 150px 200px;
+}
+
+/* Задание 5*/
+/* Сделайте так, чтобы они имели одинаковую ширину. */
+#parent-5 {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* разделить всё доступное пространство на 2 равные части */
+}
+
+/* Задание 6 */
+/* Сделайте так, чтобы они имели одинаковую ширину. */
+#parent-6 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr; 
+}
+
+/*  Задание 7 */
+/* Третий столбец был в два раза больше первого и второго. */
+#parent-7 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr; 
+}
+
+/*  Задание 8  */
+/* Третий столбец в 1.5 раза больше первого и второго. */
+#parent-8 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.5fr; 
+}
+
+/*  Задание 9  */
+/* Второй в 1.5 раза больше первого, а третий в 2.5 раза больше первого. */
+#parent-9 {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 2.5fr; 
+}
+
+/*  Задание 10  */
+/* Первый столбец 100px, остальные два одинакового размера (1fr 1fr) */
+#parent-10 {
+  display: grid;
+  grid-template-columns: 100px 1fr 1fr; 
+}
+
+/*  Задание 11  */
+/* Четыре столбца. 1-й и 4-й по 100px. 3-й в 1.5 раза больше 2-го. */
+#parent-11 {
+  display: grid;
+  grid-template-columns: 100px 1fr 1.5fr 100px; 
+}
+
+/* Задание 12 */
+/* Три столбца. Первый 20%, остальные два одинаковые */
+#parent-12 {
+  display: grid;
+  grid-template-columns: 20% 1fr 1fr; 
+}
+
+/* Задание 13 */
+/* Пять столбцов. 1-й 100px, 2-й 20%. Остальные делят остаток (1fr, 2fr, 4fr) */
+#parent-13 {
+  display: grid;
+  grid-template-columns: 100px 20% 1fr 2fr 4fr; 
+}
+
+/* Задание 14 */
+/* 4 столбца одинакового размера при помощи repeat */
+#parent-14 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); 
+}
+
+/* Задание 15 */
+/* 4 столбца по 100px, а еще 3 столбца по 2fr */
+#parent-15 {
+  display: grid;
+  grid-template-columns: repeat(4, 100px) repeat(3, 2fr);
+}
+
+/* Задание 16 */
+#parent-16 {
+  display: grid;
+  grid-template-columns: repeat(2, 100px) repeat(3, 200px) 1fr repeat(2, 10%);
+  width: 1300px; 
+  max-width: 100%; 
+  overflow-x: auto; 
+}
+
+/* Задание 17 */
+/* Первый 200px, второй занимает всё оставшееся место (1fr) */
+#parent-17 {
+  display: grid;
+  grid-template-columns: 200px 1fr; 
+}
+
+/* Задание 18 */
+/* Первый 100px, второй 150px, третий занимает остаток (1fr) */
+#parent-18 {
+  display: grid;
+  grid-template-columns: 100px 150px 1fr; 
+}
+
+/* Задание 19 */
+/* Устанавливаем ширину столбца 200px и используем auto-fill */
+#parent-19 {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 200px);
+  width: 50%; 
+  transition: width 0.3s; 
+}
+
+/* Задание 20 */
+/* Демонстрация minmax: колонка не может быть меньше 150px и больше 1fr (остатка места) */
+#parent-20 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+
+/* Задание 21 */
+#parent-21 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+/* Задание 22 */
+#parent-22 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+}
+
+/* Задание 23 */
+#parent-23 {
+  display: grid;
+  grid-template-rows: 100px 150px 200px;
+  row-gap: 10px; 
+}
+
+/* Задание 24 */
+#parent-24 {
+  display: grid;
+  grid-template-rows: repeat(3, 1fr);
+  height: 300px; 
+  row-gap: 10px;
+}
+
+/* Задание 25 */
+#parent-25 {
+  display: grid;
+  grid-template: repeat(2, 100px) / repeat(4, 1fr);
+  gap: 5px;
+}
+
+#parent-25 > div {
+  border: 1px solid #333;
+  padding: 10px;
+}
+
+#parent-25 > div:nth-child(6) {
+  grid-column: span 3; 
+}
+
+/* Задание 26 */
+#parent-26 {
+  display: grid;
+  grid-template: repeat(2, 100px) / repeat(4, 1fr);
+  gap: 5px;
+}
+
+#parent-26 > div {
+  border: 1px solid #333;
+  padding: 10px;
+}
+
+#parent-26 > div:nth-child(1) {
+  grid-column: span 2;
+}
+
+/* Задание 27 */
+#parent-27 {
+  display: grid;
+  grid-template: repeat(4, 100px) / repeat(3, 1fr);
+  gap: 5px;
+}
+
+#parent-27 > div {
+  border: 1px solid #333;
+  padding: 10px;
+}
+
+#parent-27 > div:nth-child(3),
+#parent-27 > div:nth-child(6),
+#parent-27 > div:nth-child(9),
+#parent-27 > div:nth-child(12) {
+  grid-column: span 2;
+}
+
+/* Базовые стили для этих блоков, чтобы они были похожи на картинку */
+[id^="parent-2"], [id^="parent-30"] {
+  /* Общая сетка: 3 ряда по 100px и 2 колонки */
+  display: grid;
+  grid-template: repeat(3, 100px) / repeat(2, 1fr); 
+  gap: 5px; /* Небольшой отступ для наглядности (на скрине его нет, можешь убрать) */
+  border: 2px solid #696989;
+  padding: 10px;
+  width: 600px;
+}
+
+/* Стили для самих ячеек */
+[id^="parent-2"] > div, [id^="parent-30"] > div {
+  border: 1px solid #696989;
+  padding: 10px;
+}
+
+/* Задание 28 */
+#parent-28 > div:nth-child(4) {
+  grid-row: 2 / span 2; 
+}
+
+/* Задание 29 */
+#parent-29 > div:nth-child(1) {
+  grid-column: 1;
+  grid-row: 1 / span 3; 
+}
+
+/* Задание 30 */
+#parent-30 > div:nth-child(2) {
+  grid-column: 2;
+  grid-row: 1 / span 2; 
+}
+
+/* ОБЩИЕ СТИЛИ ДЛЯ НОВЫХ ЗАДАНИЙ */
+#parent-31, #parent-32, #parent-33, #parent-34 {
+  display: grid;
+  /* Сетка 3 ряда х 3 колонки */
+  grid-template: repeat(3, 100px) / repeat(3, 1fr);
+  gap: 5px;
+  border: 2px solid #696989;
+  padding: 10px;
+  width: 600px;
+  margin-bottom: 20px;
+}
+
+#parent-31 > div, #parent-32 > div, #parent-33 > div, #parent-34 > div {
+  border: 1px solid #696989;
+  padding: 10px;
+  background-color: #f9f9f9;
+}
+
+/* Задание 31 */
+#parent-31 > div:nth-child(1) {
+  grid-row: span 2;
+}
+#parent-31 > div:nth-child(2) {
+  grid-column: span 2;
+}
+#parent-31 > div:nth-child(3) {
+  grid-column: span 2;
+}
+
+/* Задание 32 */
+#parent-32 > div:nth-child(5),
+#parent-32 > div:nth-child(7) {
+  grid-column: span 2;
+}
+
+/* Задание 33 */
+#parent-33 > div:nth-child(4) {
+  grid-column: span 2;
+}
+#parent-33 > div:nth-child(6) {
+  grid-column: span 3;
+}
+
+/* Задание 34 */
+#parent-34 > div:nth-child(1) {
+  grid-column: span 2;
+}
+#parent-34 > div:nth-child(4) {
+  grid-column: 1; 
+  grid-row: 3;     
+}
+
+#parent-34 > div:nth-child(5) {
+  grid-column: 2 / span 2; 
+  grid-row: 2;             
+}
+
+/* Базовые стили для новых блоков */
+#parent-35, #parent-36, #parent-37, #parent-38 {
+  display: grid;
+  border: 2px solid #696989;
+  padding: 10px;
+  width: 600px;
+  margin-bottom: 20px;
+}
+
+#parent-35 > div, #parent-36 > div, #parent-37 > div, #parent-38 > div {
+  border: 1px solid #696989;
+  padding: 10px;
+  background-color: #f9f9f9;
+}
+
+/* Задание 35 */
+#parent-35 {
+  grid-template: repeat(3, 100px) / repeat(3, 1fr);
+}
+
+#parent-35 > div:nth-child(1) {
+  grid-column: 1 / span 2; 
+}
+
+#parent-35 > div:nth-child(2) {
+  grid-column: 2 / span 2; 
+  grid-row: 2;
+}
+
+#parent-35 > div:nth-child(3) {
+  grid-column: 3; 
+  grid-row: 3;
+}
+
+/* Задание 36 */
+#parent-36 {
+  grid-template: repeat(5, 60px) / repeat(3, 1fr);
+}
+
+#parent-36 > div:nth-child(1) {
+  grid-column: 1 / span 2;
+}
+
+#parent-36 > div:nth-child(2) {
+  grid-column: 2 / span 2;
+  grid-row: 2;
+}
+
+#parent-36 > div:nth-child(3) {
+  grid-column: 1 / span 2;
+  grid-row: 3;
+}
+
+#parent-36 > div:nth-child(4) {
+  grid-column: 2 / span 2;
+  grid-row: 4;
+}
+
+#parent-36 > div:nth-child(5) {
+  grid-column: 1 / span 2;
+  grid-row: 5;
+}
+
+/* Задание 37 */
+/* Расстояние между СТОЛБЦАМИ 20% */
+#parent-37 {
+  grid-template: repeat(3, 80px) / repeat(3, 1fr);
+  column-gap: 20%; 
+}
+
+/* Задание 38 */
+/* Расстояние между РЯДАМИ 25% */
+#parent-38 {
+  grid-template-columns: 1fr;
+  grid-template-rows: repeat(3, 80px);
+  row-gap: 25%; 
+}
+
+/* Базовые стили для новых блоков */
+#parent-39, #parent-40, #parent-41, #parent-42 {
+  display: grid;
+  border: 2px solid #696989;
+  padding: 10px;
+  margin-bottom: 20px;
+  /* Уберем жесткую ширину 600px для этих блоков, 
+     чтобы 41-й мог сам подстроиться под контент */
+  width: max-content; 
+}
+
+#parent-39 > div, #parent-40 > div, #parent-41 > div, #parent-42 > div {
+  border: 1px solid #696989;
+  padding: 10px;
+  background-color: #f9f9f9;
+  /* Зададим минимальную высоту для красоты */
+  min-height: 60px; 
+}
+
+/* Задание 39 */
+/* Расстояние между столбцами и рядами 10px */
+#parent-39 {
+  grid-template-columns: repeat(3, 150px);
+  gap: 10px; 
+}
+
+/* Задание 40 */
+#parent-40 {
+  grid-template-columns: repeat(3, 150px);
+  column-gap: 10px;
+  row-gap: 5%; 
+}
+
+/* Задание 41 */
+#parent-41 {
+  grid-template: repeat(3, 120px) / repeat(4, 120px);
+  gap: 10px; /* Отступы как на картинке */
+}
+
+/* Задание 42 */
+#parent-42 {
+  width: 600px;
+  grid-template: repeat(3, 120px) / repeat(4, 1fr);
+  gap: 10px;
+}

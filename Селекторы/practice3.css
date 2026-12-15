@@ -1,0 +1,67 @@
+.task1 div p {
+	color: red;
+}
+
+.task2 div h2 {
+	color: red;
+}
+
+.task3 #block p {
+	color: red;
+}
+
+.task4 #block h2 {
+	color: red;
+}
+
+.task5 .bbb {
+	color: red;
+}
+
+.task6 #block .bbb {
+	color: red;
+}
+
+.task7 p.bbb {
+	color: red;
+}
+
+.task8 h2.bbb {
+	color: red;
+}
+
+.task9 #block p.bbb {
+	color: red;
+}
+
+.task10 .bbb, .xxx {
+	color: red;
+}
+
+.task11 p.bbb, h2.xxx {
+	color: red;
+}
+
+.task12 #block p.bbb, #block p.xxx {
+	color: red;
+}
+
+.task13 .fff {
+	color: red;
+}
+
+.task14 .fff p {
+	color: red;
+}
+
+.task15 p.fff {
+	color: red;
+}
+
+.task16 .fff .bbb {
+	color: red;
+}
+
+.task17 .fff h2.bbb {
+	color: red;
+}

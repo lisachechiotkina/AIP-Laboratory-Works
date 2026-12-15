@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<title>Оператор spread задания</title>
+</head>
+<body>
+	<script>
+		// функция для суммирования пяти чисел
+		function func(num1, num2, num3, num4, num5) {
+			return num1 + num2 + num3 + num4 + num5;
+		}
+
+		// №1 (spread) сумма элементов массива через функцию
+		let arr = [1, 2, 3, 4, 5];
+
+		let sumSpread = func(...arr);
+
+		console.log('№1 (spread): Сумма элементов массива', sumSpread);
+
+		// функция из задания на анализ вызова
+		function funcAnalysis(n1, n2, n3, n4, n5, n6, n7, n8) {
+			return (n1 + n2 + n3 + n4) * (n5 + n6 + n7 + n8);
+		}
+
+		// №1 (spread) анализ вызова без запуска
+		let resultAnalysis = funcAnalysis(1, ...[2, 3, 4], 5, ...[6], ...[7, 8]);
+
+		console.log('№1 (spread): Результат вызова', resultAnalysis);
+
+		// №1 (spread) минимальное значение массива через Math.min
+		let numsForMin = [7, 2, 9, 4, 1, 8];
+
+		let minSpread = Math.min(...numsForMin);
+
+		console.log('№1 (spread): Минимальное значение массива', minSpread);
+
+		// №1 (spread) анализ слияния массивов
+		let arr1Task1 = [1, 2, 3];
+		let arr2Task1 = [4, 5, 6];
+
+		let arrTask1 = ['a', ...arr1Task1, 'b', 'c', ...arr2Task1];
+
+		console.log('№1 (spread): Слияние массивов', arrTask1);
+
+		// №2 (spread) анализ слияния массивов
+		let arr1Task2 = [1, 2, 3];
+		let arr2Task2 = [4, 5, 6];
+
+		let arrTask2 = ['a', ...arr1Task2, ...arr1Task2, 'b', 'c'];
+
+		console.log('№2 (spread): Слияние массивов', arrTask2);
+
+		// №3 (spread) анализ слияния массивов
+		let arr1Task3 = [1, 2, 3];
+		let arr2Task3 = [...arr1Task3, 4, 5, 6];
+
+		let arrTask3 = ['a', 'b', 'c', ...arr2Task3];
+
+		console.log('№3 (spread): Слияние массивов', arrTask3);
+
+		// №4 (spread) анализ слияния массивов
+		let arr1Task4 = [1, 2, 3];
+		let arr2Task4 = [...arr1Task4, 4, 5, 6];
+		let arr3Task4 = [...arr2Task4, 7, 8, 9];
+
+		let arrTask4 = [0, ...arr3Task4];
+
+		console.log('№4 (spread): Слияние массивов', arrTask4);
+
+		// №5 (spread) анализ копирования массива
+		let arr1Task5 = [1, 2, 3];
+		let arr2Task5 = [...arr1Task5];
+
+		console.log('№5 (spread): Копия массива', arr2Task5);
+
+		// №1 (spread строки) разбиение строки на символы
+		let arrStrTask1 = [...'12345'];
+
+		console.log('№1 (spread строки): Разбиение строки', arrStrTask1);
+
+		// №2 (spread строки) добавление символов строки в массив
+		let arrStrTask2 = ['a', ...'12345'];
+
+		console.log('№2 (spread строки): Массив с символами строки', arrStrTask2);
+
+		// №3 (spread строки) объединение символов двух строк
+		let arrStrTask3 = [...'12345', ...'56789'];
+
+		console.log('№3 (spread строки): Символы двух строк', arrStrTask3);
+
+		// №4 (spread строки) массив плюс символы строки
+		let arr1StrTask4 = ['a', 'b', 'c'];
+		let arr2StrTask4 = [...arr1StrTask4, ...'12345'];
+
+		console.log('№4 (spread строки): Массив и символы строки', arr2StrTask4);
+	</script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<script>
+// digits-sum — задание 1
+{
+  function average(...numbers) {
+    let sum = 0;
+
+    for (const number of numbers) {
+      sum += number;
+    }
+
+    return sum / numbers.length;
+  }
+}
+
+// intro — задание 1
+{
+  const employee = ['John', 'Smit', 'development', 'programmer', 2000];
+  const [name, surname, department, position, salary] = employee;
+}
+
+// function-result — задание 1
+{
+  function getEmployee() {
+    return ['John', 'Smit', 'development', 'programmer', 2000];
+  }
+
+  const [name, surname, department, position, salary] = getEmployee();
+}
+
+// skip-elements — задание 1
+{
+  const employee = ['John', 'Smit', 'development', 'programmer', 2000];
+  const [, , department, position] = employee;
+}
+
+// rest — задание 1
+{
+  const employee = ['John', 'Smit', 'development', 'programmer', 2000];
+  const [name, surname, ...info] = employee;
+}
+
+// default-values — задание 1
+{
+  const employee = ['John', 'Smit', 'development', 'programmer'];
+  const [name, surname, department, position = 'trainee'] = employee;
+}
+
+// functions-default-values — задание 1
+{
+  const date = [];
+  const today = new Date();
+  const [
+    year = today.getFullYear(),
+    month = today.getMonth() + 1,
+    day = today.getDate()
+  ] = date;
+}
+
+// intro — задание 1
+{
+  const options = { color: 'red', width: 400, height: 500 };
+  const { color, width, height } = options;
+}
+
+// variables-names — задание 1
+{
+  const options = { color: 'red', width: 400, height: 500 };
+  const { color: c, width: w, height: h } = options;
+}
+
+// default-values — задание 1
+{
+  const options = { width: 400, height: 500 };
+  const { color = 'black', width, height } = options;
+}
+
+// variables-default-values — задание 1
+{
+  const options = { width: 400, height: 500 };
+  const { color: c = 'black', width: w, height: h } = options;
+}
+
+// function-parameters — задание 1
+{
+  function describeEmployee([name, surname, department, position, salary]) {
+    return { name, surname, department, position, salary };
+  }
+
+  describeEmployee(['John', 'Smit', 'development', 'programmer', 2000]);
+}
+
+// function-parameters — задание 2
+{
+  function describeEmployee([name, surname, info]) {
+    return { name, surname, info };
+  }
+
+  describeEmployee(['John', 'Smit', 'development', 'programmer', 2000]);
+}
+
+// function-parameters-objects — задание 1
+{
+  function describeOptions({ color, width, height }) {
+    return { color, width, height };
+  }
+
+  describeOptions({ color: 'red', width: 400, height: 500 });
+}
+
+// function-parameters-objects — задание 2
+{
+  function describeOptions({ width, height, color = 'black' }) {
+    return { color, width, height };
+  }
+
+  describeOptions({ color: 'red', width: 400, height: 500 });
+}
+</script>
+</html>

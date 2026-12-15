@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>Лаба 7 — Циклы</title>
+</head>
+<body>
+	<script>
+		// Задание №1: вывод элементов массива
+		let arr1 = ['a', 'b', 'c', 'd', 'e'];
+		for (let elem of arr1) {
+			console.log(elem);
+		}
+
+		// Задание №2: ключи объекта
+		let obj1 = {x: 1, y: 2, z: 3};
+		for (let key in obj1) {
+			console.log(key);
+		}
+
+		// Задание №3: значения объекта
+		let obj2 = {x: 1, y: 2, z: 3};
+		for (let key in obj2) {
+			console.log(obj2[key]);
+		}
+
+		// Задание №4: числа от 1 до 100
+		let i4 = 1;
+		while (i4 <= 100) {
+			console.log(i4);
+			i4++;
+		}
+
+		// Задание №5: числа от 11 до 33
+		let i5 = 11;
+		while (i5 <= 33) {
+			console.log(i5);
+			i5++;
+		}
+
+		// Задание №6: числа от 100 до 1
+		let i6 = 100;
+		while (i6 >= 1) {
+			console.log(i6);
+			i6--;
+		}
+
+		// Задание №7: умножение на 3 до 1000
+		let num7 = 5;
+		let count7 = 0;
+		while (num7 <= 1000) {
+			num7 = num7 * 3;
+			count7++;
+		}
+		console.log('Итоговое число: ' + num7);
+		console.log('Количество итераций: ' + count7);
+
+		// Задание №8: числа от 1 до 100
+		for (let i8 = 1; i8 <= 100; i8++) {
+			console.log(i8);
+		}
+
+		// Задание №9: числа от 11 до 33
+		for (let i9 = 11; i9 <= 33; i9++) {
+			console.log(i9);
+		}
+
+		// Задание №10: чётные числа от 0 до 100
+		for (let i10 = 0; i10 <= 100; i10 += 2) {
+			console.log(i10);
+		}
+
+		// Задание №11: нечётные числа от 1 до 99
+		for (let i11 = 1; i11 <= 99; i11 += 2) {
+			console.log(i11);
+		}
+
+		// Задание №12: числа от 100 до 0
+		for (let i12 = 100; i12 >= 0; i12--) {
+			console.log(i12);
+		}
+
+		// Задание №13: все элементы массива
+		let arr13 = ['a', 'b', 'c', 'd', 'e'];
+		for (let i13 = 0; i13 < arr13.length; i13++) {
+			console.log(arr13[i13]);
+		}
+
+		// Задание №14: без нулевого и последнего
+		let arr14 = ['a', 'b', 'c', 'd', 'e'];
+		for (let i14 = 1; i14 < arr14.length - 1; i14++) {
+			console.log(arr14[i14]);
+		}
+
+		// Задание №15: в обратном порядке
+		let arr15 = ['a', 'b', 'c', 'd', 'e'];
+		for (let i15 = arr15.length - 1; i15 >= 0; i15--) {
+			console.log(arr15[i15]);
+		}
+
+		// Задание №16: исправленная ошибка
+		let arr16 = ['a', 'b', 'c', 'd', 'e'];
+		for (let i16 = 0; i16 < arr16.length; i16++) {
+			console.log(arr16[i16]);
+		}
+
+		// Задание №17: элементы больше 3 и меньше 10
+		let arr17 = [2, 5, 9, 15, 1, 4];
+		for (let elem17 of arr17) {
+			if (elem17 > 3 && elem17 < 10) {
+				console.log(elem17);
+			}
+		}
+
+		// Задание №18: нечётные значения объекта
+		let obj18 = {a: 1, b: 2, c: 3, d: 4, e: 5};
+		for (let key18 in obj18) {
+			if (obj18[key18] % 2 !== 0) {
+				console.log(obj18[key18]);
+			}
+		}
+
+		// Задание №19: сумма чётных чисел от 2 до 100
+		let sum19 = 0;
+		for (let i19 = 2; i19 <= 100; i19 += 2) {
+			sum19 += i19;
+		}
+		console.log('Сумма чётных от 2 до 100: ' + sum19);
+
+		// Задание №20: сумма нечётных чисел от 1 до 99
+		let sum20 = 0;
+		for (let i20 = 1; i20 <= 99; i20 += 2) {
+			sum20 += i20;
+		}
+		console.log('Сумма нечётных от 1 до 99: ' + sum20);
+
+		// Задание №21: произведение от 1 до 20
+		let mult21 = 1;
+		for (let i21 = 1; i21 <= 20; i21++) {
+			mult21 *= i21;
+		}
+		console.log('Произведение от 1 до 20: ' + mult21);
+
+		// Задание №22: сумма элементов массива
+		let arr22 = [2, 5, 9, 3, 1, 4];
+		let sum22 = 0;
+		for (let elem22 of arr22) {
+			sum22 += elem22;
+		}
+		console.log('Сумма: ' + sum22);
+
+		// Задание №23: сумма чётных элементов
+		let arr23 = [2, 5, 9, 3, 1, 4];
+		let sum23 = 0;
+		for (let elem23 of arr23) {
+			if (elem23 % 2 === 0) {
+				sum23 += elem23;
+			}
+		}
+		console.log('Сумма чётных: ' + sum23);
+
+		// Задание №24: сумма квадратов элементов
+		let arr24 = [2, 5, 9, 3, 1, 4];
+		let sum24 = 0;
+		for (let elem24 of arr24) {
+			sum24 += elem24 ** 2;
+		}
+		console.log('Сумма квадратов: ' + sum24);
+
+		// Задание №25: произведение элементов массива
+		let arr25 = [2, 5, 9, 3, 1, 4];
+		let mult25 = 1;
+		for (let elem25 of arr25) {
+			mult25 *= elem25;
+		}
+		console.log('Произведение: ' + mult25);
+
+		// Задание №26: 5 дефисов
+		let str26 = '';
+		for (let i26 = 0; i26 < 5; i26++) {
+			str26 += '-';
+		}
+		console.log(str26);
+
+		// Задание №27: '123456789'
+		let str27 = '';
+		for (let i27 = 1; i27 <= 9; i27++) {
+			str27 += i27;
+		}
+		console.log(str27);
+
+		// Задание №28: '987654321'
+		let str28 = '';
+		for (let i28 = 9; i28 >= 1; i28--) {
+			str28 += i28;
+		}
+		console.log(str28);
+
+		// Задание №29: '-1-2-3-4-5-6-7-8-9-'
+		let str29 = '';
+		for (let i29 = 1; i29 <= 9; i29++) {
+			str29 += '-' + i29;
+		}
+		str29 += '-';
+		console.log(str29);
+
+		// Задание №30: первая цифра каждого числа
+		for (let i30 = 10; i30 <= 1000; i30++) {
+			let str30 = String(i30);
+			console.log(str30[0]);
+		}
+
+		// Задание №31: сумма первой и второй цифры
+		for (let i31 = 10; i31 <= 1000; i31++) {
+			let str31 = String(i31);
+			let sum31 = Number(str31[0]) + Number(str31[1]);
+			console.log('Число ' + i31 + ': сумма ' + sum31);
+		}
+
+		// Задание №32: первая цифра равна 1
+		for (let i32 = 10; i32 <= 1000; i32++) {
+			let str32 = String(i32);
+			if (str32[0] === '1') {
+				console.log(i32);
+			}
+		}
+
+		// Задание №33: сумма первых двух цифр равна 5
+		for (let i33 = 10; i33 <= 1000; i33++) {
+			let str33 = String(i33);
+			let sum33 = Number(str33[0]) + Number(str33[1]);
+			if (sum33 === 5) {
+				console.log(i33);
+			}
+		}
+
+		// Задание №34: без фигурных скобок
+		let arr34 = [1, 2, 3, 4, 5];
+		for (let elem34 of arr34) 
+			console.log(elem34);
+
+		// Задание №35: вывод до первого 0
+		let arr35 = [5, 8, 2, 0, 9, 4];
+		for (let elem35 of arr35) {
+			if (elem35 === 0) {
+				break;
+			}
+			console.log(elem35);
+		}
+
+		// Задание №36: сумма до первого отрицательного
+		let arr36 = [5, 8, 2, -3, 9, 4];
+		let sum36 = 0;
+		for (let elem36 of arr36) {
+			if (elem36 < 0) {
+				break;
+			}
+			sum36 += elem36;
+		}
+		console.log('Сумма до первого отрицательного: ' + sum36);
+
+		// Задание №37: позиция первого числа 3
+		let arr37 = [7, 1, 3, 8, 3, 9];
+		let pos37 = -1;
+		for (let i37 = 0; i37 < arr37.length; i37++) {
+			if (arr37[i37] === 3) {
+				pos37 = i37;
+				break;
+			}
+		}
+		console.log('Позиция первого числа 3: ' + pos37);
+
+		// Задание №38: сколько чисел сложить, чтобы сумма > 100
+		let sum38 = 0;
+		let count38 = 0;
+		for (let i38 = 1; ; i38++) {
+			sum38 += i38;
+			count38++;
+			if (sum38 > 100) {
+				break;
+			}
+		}
+		console.log('Нужно сложить чисел: ' + count38);
+
+		// Задание №39: чётные числа через continue
+		for (let i39 = 1; i39 <= 100; i39++) {
+			if (i39 % 2 !== 0) {
+				continue;
+			}
+			console.log(i39);
+		}
+
+		// Задание №40: '111222333444555666777888999'
+		let str40 = '';
+		for (let i40 = 1; i40 <= 9; i40++) {
+			for (let j40 = 1; j40 <= 3; j40++) {
+				str40 += i40;
+			}
+		}
+		console.log(str40);
+
+		// Задание №41: '11 12 13 21 22 23 31 32 33'
+		let str41 = '';
+		for (let i41 = 1; i41 <= 3; i41++) {
+			for (let j41 = 1; j41 <= 3; j41++) {
+				str41 += String(i41) + String(j41) + ' ';
+			}
+		}
+		console.log(str41.trim());
+
+		// Задание №42: массив от 1 до 10
+		let arr42 = [];
+		for (let i42 = 1; i42 <= 10; i42++) {
+			arr42.push(i42);
+		}
+		console.log(arr42);
+
+		// Задание №43: 10 букв 'x'
+		let arr43 = [];
+		for (let i43 = 0; i43 < 10; i43++) {
+			arr43.push('x');
+		}
+		console.log(arr43);
+
+		// Задание №44: только положительные числа
+		let arr44 = [-5, 3, 0, 8, -2, 7, -1, 4];
+		let positive44 = [];
+		for (let elem44 of arr44) {
+			if (elem44 > 0) {
+				positive44.push(elem44);
+			}
+		}
+		console.log(positive44);
+
+		// Задание №45: возведение в квадрат
+		let arr45 = [1, 2, 3, 4, 5];
+		for (let i45 = 0; i45 < arr45.length; i45++) {
+			arr45[i45] = arr45[i45] ** 2;
+		}
+		console.log(arr45);
+
+		// Задание №46: отнять единицу
+		let arr46 = [2, 3, 4, 5, 6];
+		for (let i46 = 0; i46 < arr46.length; i46++) {
+			arr46[i46] = arr46[i46] - 1;
+		}
+		console.log(arr46);
+
+		// Задание №47: прибавить 10
+		let arr47 = [1, 2, 3, 4, 5];
+		for (let i47 = 0; i47 < arr47.length; i47++) {
+			arr47[i47] = arr47[i47] + 10;
+		}
+		console.log(arr47);
+
+		// Задание №48: объект из двух массивов
+		let keys48 = ['a', 'b', 'c', 'd', 'e'];
+		let values48 = [1, 2, 3, 4, 5];
+		let obj48 = {};
+		for (let i48 = 0; i48 < keys48.length; i48++) {
+			obj48[keys48[i48]] = values48[i48];
+		}
+		console.log(obj48);
+
+		// Задание №49: новый объект с чётными значениями
+		let obj49 = {a: 1, b: 2, c: 3, d: 4, e: 5};
+		let obj49new = {};
+		for (let key49 in obj49) {
+			if (obj49[key49] % 2 === 0) {
+				obj49new[key49] = obj49[key49];
+			}
+		}
+		console.log(obj49new);
+
+		// Задание №50: поменять ключи и значения местами
+		let obj50 = {a: 1, b: 2, c: 3, d: 4, e: 5};
+		let obj50new = {};
+		for (let key50 in obj50) {
+			obj50new[obj50[key50]] = key50;
+		}
+		console.log(obj50new);
+
+		// Задание №51: возведение в квадрат
+		let obj51 = {x: 1, y: 2, z: 3};
+		for (let key51 in obj51) {
+			obj51[key51] = obj51[key51] ** 2;
+		}
+		console.log(obj51);
+
+		// Задание №52: увеличить на 1
+		let obj52 = {x: 1, y: 2, z: 3};
+		for (let key52 in obj52) {
+			obj52[key52] = obj52[key52] + 1;
+		}
+		console.log(obj52);
+
+		// Задание №53: есть ли в массиве элемент 'c'
+		let arr53 = ['a', 'b', 'c', 'd', 'e'];
+		let flag53 = false;
+		for (let elem53 of arr53) {
+			if (elem53 === 'c') {
+				flag53 = true;
+				break;
+			}
+		}
+		if (flag53 === true) {
+			console.log('+++');
+		} else {
+			console.log('---');
+		}
+
+		// Задание №54: простое ли число
+		let num54 = 17;
+		let flag54 = true;
+		if (num54 <= 1) {
+			flag54 = false;
+		} else {
+			for (let i54 = 2; i54 < num54; i54++) {
+				if (num54 % i54 === 0) {
+					flag54 = false;
+					break;
+				}
+			}
+		}
+		if (flag54 === true) {
+			console.log('число простое');
+		} else {
+			console.log('число составное');
+		}
+
+		// Задание №55: сумма элементов с первой цифрой 1 или 2
+		let arr55 = [10, 20, 30, 40, 21, 32, 51];
+		let sum55 = 0;
+		for (let elem55 of arr55) {
+			let first55 = String(elem55)[0];
+			if (first55 === '1' || first55 === '2') {
+				sum55 += elem55;
+			}
+		}
+		console.log('Сумма: ' + sum55);
+
+		// Задание №56: исправленная версия
+		let obj56 = {a: 10, b: 20, c: 30, d: 40, e: 50};
+		let sum56 = 0;
+		for (let key56 in obj56) {
+			let value56 = obj56[key56];
+			let first56 = String(value56)[0];
+			if (first56 === '1' || first56 === '2') {
+				sum56 += value56;
+			}
+		}
+		console.log(sum56);
+
+		// Задание №57: исправленные версии
+		for (let i1 = 0; i1 <= 10; i1++) console.log('№1: ' + i1);
+		for (let i2 = 10; i2 > 0; i2--) console.log('№2: ' + i2);
+		for (let i3 = 10; i3 >= 0; i3--) console.log('№3: ' + i3);
+		
+		let i4x = 0;
+		while (i4x <= 10) { console.log('№4: ' + i4x); i4x++; }
+		
+		let res5 = 0;
+		for (let i5 = 1; i5 <= 10; i5++) res5 += i5;
+		console.log('№5: ' + res5);
+		
+		let res6 = 1;
+		for (let i6 = 1; i6 <= 10; i6++) res6 *= i6;
+		console.log('№6: ' + res6);
+		
+		let arr7 = ['1', '2', '3', '4', '5'];
+		let sum7 = 0;
+		for (let elem7 of arr7) sum7 += +elem7;
+		console.log('№7: ' + sum7);
+		
+		let arr8 = ['1', '2', '3', '4', '5'];
+		let sum8 = 0;
+		for (let elem8 of arr8) sum8 += +elem8;
+		console.log('№8: ' + sum8);
+		
+		let arr9 = ['1', '2', '3', '4', '5'];
+		let sum9 = 0;
+		for (let elem9 of arr9) sum9 += +elem9;
+		console.log('№9: ' + sum9);
+		
+		let arr10 = ['1', '2', '3', '4', '5'];
+		let sum10 = 0;
+		for (let i10x = 0; i10x < arr10.length; i10x++) sum10 += +arr10[i10x];
+		console.log('№10: ' + sum10);
+		
+		let arr11 = ['1', '2', '3', '4', '5'];
+		let sum11 = 0;
+		for (let i11x = 0; i11x < arr11.length; i11x++) sum11 += +arr11[i11x];
+		console.log('№11: ' + sum11);
+		
+		let arr12 = ['1', '2', '3', '4', '5'];
+		let sum12 = 0;
+		for (let i12x = 0; i12x < arr12.length; i12x++) sum12 += +arr12[i12x];
+		console.log('№12: ' + sum12);
+		
+		let arr13x = [1, 2, 3, 4, 5];
+		for (let i13x = 0; i13x < arr13x.length; i13x++) arr13x[i13x] = arr13x[i13x] ** 2;
+		console.log('№13: ' + arr13x);
+		
+		let arr14x = [];
+		for (let i14x = 1; i14x <= 5; i14x++) arr14x.push(i14x);
+		console.log('№14: ' + arr14x);
+		
+		let obj15 = {a: 1, b: 2, c: 3};
+		let sum15 = 0;
+		for (let key15 in obj15) sum15 += obj15[key15];
+		console.log('№15: ' + sum15);
+		
+		let obj16 = {a: 1, b: 2, c: 3};
+		let sum16 = 0;
+		for (let key16 in obj16) sum16 += +obj16[key16];
+		console.log('№16: ' + sum16);
+		
+		let arr17x = [1, 2, 3, 4, 5];
+		let res17x = '---';
+		for (let elem17x of arr17x) {
+			if (elem17x === 3) { res17x = '+++'; break; }
+		}
+		console.log('№17: ' + res17x);
+		
+		let arr18x = [];
+		for (let i18x = 1; i18x <= 5; i18x++) arr18x.push(i18x);
+		console.log('№18: ' + arr18x);
+		
+		let arr19x = [1, 2, 3, 4, 5];
+		let res19x = false;
+		for (let elem19x of arr19x) {
+			if (elem19x === 3) { res19x = true; break; }
+		}
+		console.log('№19: ' + res19x);
+		
+		let arr20x = [1, 2, 3, 4, 5];
+		for (let elem20x of arr20x) {
+			if (elem20x % 2 === 0) console.log('№20: ' + elem20x);
+		}
+		
+		let arr21x = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+		let res21x = [];
+		for (let elem21x of arr21x) {
+			if (elem21x % 2 !== 0) res21x.push(elem21x);
+		}
+		console.log('№21: ' + res21x);
+
+		// ОТРАБОТКА ЦИКЛОВ
+		for (let i_p1 = 1; i_p1 <= 100; i_p1++) console.log(i_p1);
+		for (let i_p2 = 100; i_p2 >= 1; i_p2--) console.log(i_p2);
+		for (let i_p3 = 2; i_p3 <= 100; i_p3 += 2) console.log(i_p3);
+		
+		let arr_p4 = [];
+		for (let i_p4 = 0; i_p4 < 10; i_p4++) arr_p4.push('x');
+		console.log('№4:', arr_p4);
+		
+		let arr_p5 = [];
+		for (let i_p5 = 1; i_p5 <= 10; i_p5++) arr_p5.push(i_p5);
+		console.log('№5:', arr_p5);
+		
+		let arr_p6 = [-5, 2, 15, 8, 0, 3, 20];
+		let res_p6 = [];
+		for (let elem_p6 of arr_p6) {
+			if (elem_p6 > 0 && elem_p6 < 10) res_p6.push(elem_p6);
+		}
+		console.log('№6:', res_p6);
+		
+		let arr_p7 = [1, 2, 3, 4, 5, 6];
+		let has5_p7 = false;
+		for (let elem_p7 of arr_p7) {
+			if (elem_p7 === 5) { has5_p7 = true; break; }
+		}
+		console.log('№7: ' + (has5_p7 ? 'есть 5' : 'нет 5'));
+		
+		let arr_p8 = [10, 20, 30];
+		let sum_p8 = 0;
+		for (let elem_p8 of arr_p8) sum_p8 += elem_p8;
+		console.log('№8:', sum_p8);
+		
+		let arr_p9 = [2, 3, 4];
+		let sum_p9 = 0;
+		for (let elem_p9 of arr_p9) sum_p9 += elem_p9 ** 2;
+		console.log('№9:', sum_p9);
+		
+		let arr_p10 = [10, 20, 30, 40];
+		let sum_p10 = 0;
+		for (let elem_p10 of arr_p10) sum_p10 += elem_p10;
+		console.log('№10:', sum_p10 / arr_p10.length);
+		
+		let num_p11 = 5;
+		let fact_p11 = 1;
+		for (let i_p11 = 1; i_p11 <= num_p11; i_p11++) fact_p11 *= i_p11;
+		console.log('№11:', fact_p11);
+		
+		let arr_p12 = [];
+		for (let i_p12 = 10; i_p12 >= 1; i_p12--) arr_p12.push(i_p12);
+		console.log('№12:', arr_p12);
+		
+		let arr_p13 = [-5, 10, -2, 15];
+		let sum_p13 = 0;
+		for (let elem_p13 of arr_p13) {
+			if (elem_p13 > 0) sum_p13 += elem_p13;
+		}
+		console.log('№13:', sum_p13);
+		
+		let arr_p14 = [10, 20, 30, 50, 235, 3000];
+		for (let elem_p14 of arr_p14) {
+			let first_p14 = String(elem_p14)[0];
+			if (first_p14 === '1' || first_p14 === '2' || first_p14 === '5') console.log('№14:', elem_p14);
+		}
+		
+		let arr_p15 = [1, 2, 3, 4, 5];
+		for (let i_p15 = arr_p15.length - 1; i_p15 >= 0; i_p15--) console.log('№15:', arr_p15[i_p15]);
+		
+		let arr_p16 = [0, 5, 2, 8, 4];
+		for (let i_p16 = 0; i_p16 < arr_p16.length; i_p16++) {
+			if (arr_p16[i_p16] === i_p16) console.log('№16:', arr_p16[i_p16]);
+		}
+		
+		let arr_p17 = [1, 2, 3, 4, 5];
+		for (let elem_p17 of arr_p17) document.write(elem_p17 + '<br>');
+		
+		let arr_p18 = [1, 2, 3, 4, 5];
+		for (let elem_p18 of arr_p18) document.write('<p>' + elem_p18 + '</p>');
+		
+		let days_p19 = ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'];
+		for (let i_p19 = 0; i_p19 < days_p19.length; i_p19++) {
+			if (i_p19 >= 5) document.write('<b>' + days_p19[i_p19] + '</b><br>');
+			else document.write(days_p19[i_p19] + '<br>');
+		}
+		
+		let days_p20 = ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'];
+		let currentDay_p20 = 3;
+		for (let i_p20 = 0; i_p20 < days_p20.length; i_p20++) {
+			if (i_p20 === currentDay_p20) document.write('<i>' + days_p20[i_p20] + '</i><br>');
+			else document.write(days_p20[i_p20] + '<br>');
+		}
+		
+		let obj_p21 = {employee1: 100, employee2: 200, employee3: 300, employee4: 400};
+		for (let key_p21 in obj_p21) obj_p21[key_p21] = obj_p21[key_p21] * 1.1;
+		console.log('№21:', obj_p21);
+		
+		let obj_p22 = {employee1: 100, employee2: 500, employee3: 300, employee4: 600};
+		for (let key_p22 in obj_p22) {
+			if (obj_p22[key_p22] <= 400) obj_p22[key_p22] = obj_p22[key_p22] * 1.1;
+		}
+		console.log('№22:', obj_p22);
+		
+		let arr1_p23 = [1, 2, 3, 4, 5];
+		let arr2_p23 = [6, 7, 8, 9, 10];
+		let obj_p23 = {};
+		for (let i_p23 = 0; i_p23 < arr1_p23.length; i_p23++) obj_p23[arr1_p23[i_p23]] = arr2_p23[i_p23];
+		console.log('№23:', obj_p23);
+		
+		let obj_p24 = {1: 6, 2: 7, 3: 8, 4: 9, 5: 10};
+		let sumKeys_p24 = 0;
+		let sumVals_p24 = 0;
+		for (let key_p24 in obj_p24) {
+			sumKeys_p24 += +key_p24;
+			sumVals_p24 += obj_p24[key_p24];
+		}
+		console.log('№24:', sumKeys_p24 / sumVals_p24);
+		
+		let obj_p25 = {'a': 1, 'b': 2, 'c': 3, 'd': 4, 'e': 5};
+		let keys_p25 = [];
+		let vals_p25 = [];
+		for (let key_p25 in obj_p25) {
+			keys_p25.push(key_p25);
+			vals_p25.push(obj_p25[key_p25]);
+		}
+		console.log('№25 keys:', keys_p25);
+		console.log('№25 vals:', vals_p25);
+		
+		let obj_p26 = {1: 125, 2: 225, 3: 128, 4: 356, 5: 145, 6: 281, 7: 452};
+		let res_p26 = [];
+		for (let key_p26 in obj_p26) {
+			let first_p26 = String(obj_p26[key_p26])[0];
+			if (first_p26 === '1' || first_p26 === '2') res_p26.push(obj_p26[key_p26]);
+		}
+		console.log('№26:', res_p26);
+		
+		let arr_p27 = ['a', 'b', 'c', 'd', 'e'];
+		let obj_p27 = {};
+		for (let i_p27 = 0; i_p27 < arr_p27.length; i_p27++) obj_p27[i_p27 + 1] = arr_p27[i_p27];
+		console.log('№27:', obj_p27);
+		
+		let arr_p28 = ['a', 'b', 'c', 'd', 'e'];
+		let obj_p28 = {};
+		for (let i_p28 = 0; i_p28 < arr_p28.length; i_p28++) obj_p28[arr_p28[i_p28]] = i_p28 + 1;
+		console.log('№28:', obj_p28);
+
+	</script>
+</body>
+</html>

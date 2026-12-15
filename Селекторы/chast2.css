@@ -1,0 +1,168 @@
+.task1 #elem + li {
+	color: red;
+}
+
+.task2 .elem + li {
+	color: red;
+}
+.task3 #elem ~ li {
+	color: red;
+}
+.task4 main * p {
+	color: red;
+}
+.task5 [title] {
+	color: red;
+}
+
+.task5 p[title] {
+	color: red;
+}
+
+.task5 p[title="hello"] {
+	color: red;
+}
+
+.task5 a[href^="http://"] {
+	color: red;
+}
+
+.task5 a[href$=".html"] {
+	color: red;
+}
+
+.task5 p[title*="hello"] {
+	color: red;
+}
+
+.task5 p[class^="top-"] {
+	color: red;
+}
+.task6 a:link {
+	color: blue;
+}
+.task6 a:visited {
+	color: green;
+}
+.task6 a:hover {
+	color: red;
+	text-decoration: none;
+}
+.task6 a:active {
+	color: black;
+}
+.task7 a {
+	color: blue;
+	text-decoration: none;
+}
+.task7 a:hover {
+	color: red;
+	text-decoration: underline;
+}
+.task8 #test a {
+	color: red;
+}
+.task8 #test a:hover {
+	text-decoration: none;
+}
+.task9 a.zzz {
+	color: red;
+}
+.task9 a.zzz:hover {
+	text-decoration: none;
+}
+
+.task10 #block a.zzz {
+	color: red;
+}
+.task10 #block a.zzz:hover {
+	text-decoration: none;
+}
+
+.task11 .block a.zzz {
+	color: red;
+}
+.task11 .block a.zzz:hover {
+	text-decoration: none;
+}
+.task12 li:first-child {
+	color: red;
+}
+
+.task13 li:last-child {
+	color: green;
+}
+
+.task14 li:first-child {
+	color: red;
+}
+.task14 li:last-child {
+	color: green;
+}
+.task15 li:nth-child(3) {
+	color: red;
+}
+
+.task16 li:nth-child(odd) {
+	color: red;
+}
+.task16 li:nth-child(even) {
+	color: green;
+}
+
+.task17 li:nth-child(3n) {
+	color: red;
+}
+
+.task18 li:nth-last-child(2) {
+	color: red;
+}
+.task19 li:only-child {
+	color: red;
+}
+.task19 ul {
+	margin-bottom: 10px;
+}
+.task20 li {
+	border: 1px solid red;
+	width: 100px;
+}
+.task20 li:empty {
+	border: 1px solid blue;
+}
+.task21 div {
+	border: 1px dashed black;
+	padding: 15px;
+	margin-bottom: 10px;
+}
+
+.task21 p:first-of-type {
+	color: red;
+}
+
+.task21 h2:last-of-type {
+	color: green;
+}
+
+.task21 h2:nth-of-type(2) {
+	color: blue;
+}
+
+.task21 h2:nth-last-of-type(2) {
+	color: orange;
+}
+
+.task21 h2:only-of-type {
+	color: purple;
+}
+.task22 li:not(.elem) {
+	color: red;
+}
+
+.task23 li:not(:first-child) {
+	color: red;
+}
+
+.task24 li:not(:first-child):not(:last-child) {
+	color: red;
+}

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>Лаба 8 — Стандартные методы</title>
+</head>
+<body>
+    <script>
+ // №1
+console.log(Math.pow(2, 10));
+
+// №2
+console.log(Math.sqrt(245));
+
+// №3
+let arr = [4, 2, 5, 19, 13, 0, 10];
+let sum = 0;
+
+for (let i = 0; i < arr.length; i++) {
+    sum += Math.pow(arr[i], 3);
+}
+
+console.log(Math.sqrt(sum));
+
+// №1
+let sqrt379 = Math.sqrt(379);
+console.log(Math.round(sqrt379)); // до целых
+console.log(Number(sqrt379.toFixed(1))); // до десятых
+console.log(Number(sqrt379.toFixed(2))); // до сотых
+
+// №2
+let sqrt587 = Math.sqrt(587);
+let objRound = {
+    'floor': Math.floor(sqrt587),
+    'ceil': Math.ceil(sqrt587)
+};
+console.log(objRound);
+
+// №1
+let minNum = Math.min(4, -2, 5, 19, -130, 0, 10);
+let maxNum = Math.max(4, -2, 5, 19, -130, 0, 10);
+
+console.log(minNum);
+console.log(maxNum);
+
+// №1
+let randomNum = Math.floor(Math.random() * 100) + 1;
+console.log(randomNum);
+
+// №2
+let randomArr = [];
+
+for (let i = 0; i < 10; i++) {
+    randomArr.push(Math.floor(Math.random() * 100));
+}
+
+console.log(randomArr);
+
+// №1
+let a = 10;
+let b = 25;
+
+let absDiff = Math.abs(a - b);
+
+console.log(absDiff);
+
+// №1
+let str1 = 'js';
+console.log(str1.toUpperCase());
+
+// №2
+let str2 = 'JS';
+console.log(str2.toLowerCase());
+
+// №1
+let str3 = 'i study javascript';
+
+let studySubstr = str3.substr(2, 5);
+let studySubstring = str3.substring(2, 7);
+let studySlice = str3.slice(2, 7);
+
+let jsSubstr = str3.substr(8);
+let jsSubstring = str3.substring(8);
+let jsSlice = str3.slice(8);
+
+console.log(studySubstr);
+console.log(studySubstring);
+console.log(studySlice);
+
+console.log(jsSubstr);
+console.log(jsSubstring);
+console.log(jsSlice);
+
+
+// №1
+let str4 = 'http://example.com';
+console.log(str4.startsWith('http://'));
+
+// №2
+let str5 = 'index.html';
+console.log(str5.endsWith('.html'));
+
+// №1
+let str6 = '1-2-3-4-5';
+
+while (str6.includes('-')) {
+    str6 = str6.replace('-', '.');
+}
+
+console.log(str6);
+
+// №1
+let str7 = '1-2-3-4-5';
+let arr7 = str7.split('-');
+console.log(arr7);
+
+// №2
+let str8 = '12345';
+let arr8 = str8.split('');
+console.log(arr8);
+
+// №3
+let arr9 = [1, 2, 3, 4, 5];
+let str9 = arr9.join('-');
+console.log(str9);
+
+// №1
+let arr10 = [1, 2, 3];
+console.log(arr10.shift());
+
+// №2
+let arr11 = [1, 2, 3];
+console.log(arr11.pop());
+
+// №3
+let arr12 = [1, 2, 3];
+arr12.push(4, 5, 6);
+console.log(arr12);
+
+// №4
+let arr13 = [1, 2, 3];
+arr13.unshift(4, 5, 6);
+console.log(arr13);
+
+// №1
+let arr14 = [1, 2, 3, 4, 5];
+let arr15 = arr14.slice(0, 3);
+console.log(arr15);
+
+// №2
+let arr16 = [1, 2, 3, 4, 5];
+let arr17 = arr16.slice(3);
+console.log(arr17);
+
+// №1
+let arr18 = [1, 2, 3, 4, 5];
+arr18.splice(1, 2);
+console.log(arr18);
+
+// №2
+let arr19 = [1, 2, 3, 4, 5];
+arr19.splice(3, 0, 'a', 'b', 'c');
+console.log(arr19);
+
+// №3
+let arr20 = [1, 2, 3, 4, 5];
+arr20.splice(1, 0, 'a', 'b');
+arr20.splice(6, 0, 'c');
+arr20.splice(8, 0, 'e');
+console.log(arr20);
+
+
+// №1
+let arr21 = [1, 2, 3, 4, 5];
+let hasThree = arr21.includes(3);
+
+console.log(hasThree);
+
+// №1
+let obj1 = {a: 1, b: 2, c: 3};
+let keysArr = Object.keys(obj1);
+
+console.log(keysArr);
+
+// №1
+let num1 = 12345;
+let arr1 = String(num1).split('');
+
+let sum1 = 0;
+for (let digit of arr1) {
+    sum1 += Number(digit);
+}
+
+console.log(sum1);
+
+// №2
+let num2 = 12345;
+let arr2 = String(num2).split('');
+
+let sum2 = 0;
+for (let digit of arr2) {
+    sum2 += Number(digit);
+}
+
+console.log(sum2);
+
+// №3
+let num3 = 12345;
+let arr3 = String(num3).split('');
+
+let sum3 = 0;
+for (let digit of arr3) {
+    sum3 += Number(digit);
+}
+
+console.log(sum3);
+
+// №4
+let num4 = 12345;
+let arr4 = String(num4).split('');
+
+let sum4 = 0;
+for (let digit of arr4) {
+    sum4 += Number(digit);
+}
+
+console.log(sum4);
+
+// №5
+let num5 = 12345;
+let arr5 = String(num5).split('');
+
+let prod5 = 1;
+for (let digit of arr5) {
+    prod5 *= Number(digit);
+}
+
+console.log(prod5);
+
+
+    </script>
+</body>
+</html>

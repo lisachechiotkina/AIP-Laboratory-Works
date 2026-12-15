@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Все задания</title>
+</head>
+<body>
+    <script>
+        // 1. МАССИВЫ: ВВЕДЕНИЕ
+        let arr1 = [1, 2, 3];
+        console.log(arr1);
+
+        let arr2 = ['a', 'b', 'c'];
+        console.log(arr2);
+
+
+        //2. ПОЛУЧЕНИЕ ЭЛЕМЕНТОВ
+        let arrB1 = [1, 2, 3];
+        console.log(arrB1[0]);
+        console.log(arrB1[1]);
+        console.log(arrB1[2]);
+
+        let arrB2 = [1, 2, 3];
+        console.log(arrB2[0]);
+        console.log(arrB2[1]);
+        console.log(arrB2[2]);
+
+        let arrB3 = [1, 2, 3];
+        let sumB3 = arrB3[0] + arrB3[1] + arrB3[2];
+        console.log(sumB3);
+
+        let arrB4 = ['a', 'b', 'c', 'd'];
+        console.log(arrB4[0] + '+' + arrB4[1] + '+' + arrB4[2] + '+' + arrB4[3]);
+
+
+        //3. ДЛИНА МАССИВА 
+        let arrC1 = [1, 2, 3, 4, 5];
+        console.log(arrC1.length);
+
+        let arrC2 = ['a', 'b', 'c', 'd'];
+        console.log(arrC2[arrC2.length - 1]);
+
+
+        // 4. ИЗМЕНЕНИЕ ЭЛЕМЕНТОВ
+        let arrD1 = ['a', 'b', 'c'];
+        arrD1[0] = 1;
+        arrD1[1] = 2;
+        arrD1[2] = 3;
+        console.log(arrD1);
+
+
+        //  5. ПЕРЕЗАПИСЬ (+=) 
+        let arrE1 = [1, 2, 3, 4, 5];
+        arrE1[0] += 3;
+        arrE1[1] += 3;
+        arrE1[2] += 3;
+        arrE1[3] += 3;
+        arrE1[4] += 3;
+        console.log(arrE1);
+
+
+        // 6. ИНКРЕМЕНТ
+        let arrF1 = [1, 2, 3];
+        arrF1[0]++;
+        arrF1[1]++;
+        arrF1[2]++;
+        console.log(arrF1);
+
+
+        // 7. ДОБАВЛЕНИЕ ПО КЛЮЧАМ
+        let arrG1 = [];
+        arrG1[0] = 1;
+        arrG1[1] = 2;
+        arrG1[2] = 3;
+        console.log(arrG1);
+
+        let arrG2 = [1, 2, 3];
+        arrG2[3] = 4;
+        arrG2[4] = 5;
+        console.log(arrG2);
+
+
+        //8. РАЗРЕЖЕННЫЙ МАССИВ 
+        let arrH1 = [];
+        arrH1[3] = 'a';
+        arrH1[8] = 'b';
+        console.log(arrH1.length);
+
+
+        // 9. PUSH 
+        let arrI1 = [];
+        arrI1.push(1);
+        arrI1.push(2);
+        arrI1.push(3);
+        console.log(arrI1);
+
+        let arrI2 = [1, 2, 3];
+        arrI2.push(4);
+        arrI2.push(5);
+        console.log(arrI2);
+
+
+        // 10. КЛЮЧИ ИЗ ПЕРЕМЕННЫХ (массивы) 
+        let arrJ1 = ['a', 'b', 'c'];
+        let keyJ1 = 2;
+        console.log(arrJ1[keyJ1]);
+
+        let arrJ2 = [1, 2, 3, 4, 5];
+        let keyJ2a = 1;
+        let keyJ2b = 2;
+        console.log(arrJ2[keyJ2a] + arrJ2[keyJ2b]);
+
+
+        // 11. DELETE В МАССИВАХ 
+        let arrK1 = ['a', 'b', 'c', 'd', 'e'];
+        delete arrK1[1];
+        delete arrK1[3];
+        console.log(arrK1);
+        console.log(arrK1.length);
+
+
+        // 12. ПОИСК ОШИБОК (массивы) 
+        let arrL1 = [1, 2, 3, 4, 5];
+        console.log(arrL1[arrL1.length - 1]);
+
+        let arrL2 = [1, 2, 3, 4, 5];
+        console.log(arrL2[0] + arrL2[1] + arrL2[2] + arrL2[3] + arrL2[4]);
+
+        let arrL3 = [1, 2, 3, 4, 5];
+        console.log(arrL3.length);
+
+        let arrL4 = [1, 2, 3, 4, 5];
+        console.log(arrL4.length);
+
+
+        // 13. ОБЪЕКТЫ: ДНИ НЕДЕЛИ
+        let objM1 = {1: 'Понедельник', 2: 'Вторник', 3: 'Среда', 4: 'Четверг', 5: 'Пятница', 6: 'Суббота', 7: 'Воскресенье'};
+        console.log(objM1[1]);
+        console.log(objM1[2]);
+        console.log(objM1[3]);
+        console.log(objM1[4]);
+        console.log(objM1[5]);
+        console.log(objM1[6]);
+        console.log(objM1[7]);
+
+
+        //  14. ОБЪЕКТ С МЕСЯЦАМИ 
+        let objN1 = {
+            1: 'Январь', 2: 'Февраль', 3: 'Март', 4: 'Апрель',
+            5: 'Май', 6: 'Июнь', 7: 'Июль', 8: 'Август',
+            9: 'Сентябрь', 10: 'Октябрь', 11: 'Ноябрь', 12: 'Декабрь'
+        };
+        console.log(objN1);
+
+
+        //  15. СТРОКОВЫЕ КЛЮЧИ (user) 
+        let userO1 = {name: 'Иван', surname: 'Иванов', patronymic: 'Иванович'};
+        console.log(userO1.name + ' ' + userO1.surname + ' ' + userO1.patronymic);
+
+
+        //  16. СВОЙСТВА ЧЕРЕЗ ТОЧКУ (date) 
+        let dateP1 = {year: 2026, month: 10, day: 6};
+        console.log(dateP1.year + '-' + dateP1.month + '-' + dateP1.day);
+
+
+        //  17. ОГРАНИЧЕНИЯ НА КЛЮЧИ 
+        let objQ1 = {'1a': 1, 'b2': 2, 'c-c': 3, 'd 4': 4, 'e5': 5};
+        console.log(objQ1['1a']);
+        console.log(objQ1.b2);
+        console.log(objQ1['c-c']);
+        console.log(objQ1['d 4']);
+        console.log(objQ1.e5);
+
+
+        //  18. ИЗМЕНЕНИЕ ЭЛЕМЕНТОВ ОБЪЕКТА 
+        let objR1 = {x: 1, y: 2, z: 3};
+        objR1.x = objR1.x * objR1.x;
+        objR1.y = objR1.y * objR1.y;
+        objR1.z = objR1.z * objR1.z;
+        console.log(objR1);
+
+
+        //  19. ДОБАВЛЕНИЕ В ОБЪЕКТ 
+        let objS1 = {};
+        objS1.a = 1;
+        objS1.b = 2;
+        objS1.c = 3;
+        console.log(objS1);
+
+
+        //  20. НЕУПОРЯДОЧЕННОСТЬ ОБЪЕКТОВ 
+        let objT1 = {3: 'c', 1: 'a', 2: 'b'};
+        console.log(objT1[1]);
+        console.log(objT1[2]);
+        console.log(objT1[3]);
+
+
+        //  21. МАССИВ КЛЮЧЕЙ 
+        let objU1 = {x: 1, y: 2, z: 3};
+        let keysU1 = Object.keys(objU1);
+        console.log(keysU1);
+
+
+        //  22. ДЛИНА ОБЪЕКТА 
+        let objV1 = {x: 1, y: 2, z: 3};
+        console.log(Object.keys(objV1).length);
+
+
+        //  23. КЛЮЧИ ОБЪЕКТОВ ИЗ ПЕРЕМЕННЫХ 
+        let objW1 = {x: 1, y: 2, z: 3};
+        let keyW1 = 'y';
+        console.log(objW1[keyW1]);
+
+
+        //  24. ИСПРАВЛЕНИЕ obj[x] 
+        let objX1 = {x: 1, y: 2, z: 3};
+        console.log(objX1['x']);
+
+        let objX2 = {x: 1, y: 2, z: 3};
+        let keyX2 = 'x';
+        console.log(objX2[keyX2]);
+
+
+        //  25. ИСПРАВЛЕНИЕ obj.prop 
+        let objY1 = {x: 1, y: 2, z: 3};
+        let propY1 = 'x';
+        console.log(objY1[propY1]);
+
+        let objY2 = {x: 1, y: 2, z: 3};
+        let propY2 = 'x';
+        console.log(objY2[propY2]);
+
+
+        //  26. ВЫЧИСЛЯЕМЫЕ СВОЙСТВА 
+        let keyZ1 = 'x';
+        let objZ1 = {[keyZ1]: 1, y: 2, z: 3};
+        console.log(objZ1);
+
+        let keyZ2a = 'x';
+        let keyZ2b = 'y';
+        let keyZ2c = 'z';
+        let objZ2 = {[keyZ2a]: 1, [keyZ2b]: 2, [keyZ2c]: 3};
+        console.log(objZ2);
+
+
+        //  27. ОПЕРАТОР IN 
+        let objAA1 = {x: 1, y: 2, z: 3};
+        console.log('x' in objAA1);
+        console.log('w' in objAA1);
+
+
+        //  28. DELETE В ОБЪЕКТАХ 
+        let objAB1 = {x: 1, y: 2, z: 3};
+        delete objAB1.x;
+        console.log('x' in objAB1);
+
+
+        //  29. TYPEOF 
+        let testAC1 = {x: 1, y: 2, z: 3};
+        console.log(testAC1);
+        console.log(typeof testAC1);
+
+        console.log(testAC1.x);
+        console.log(typeof testAC1.x);
+
+        let testAC2 = [1, 2, 3];
+        console.log(testAC2);
+        console.log(typeof testAC2);
+
+        console.log(testAC2[1]);
+        console.log(typeof testAC2[1]);
+
+        let testAC3 = [1, 2, 3];
+        let testAC4 = 1;
+        console.log(testAC3);
+        console.log(typeof testAC3);
+
+        console.log(testAC3[testAC4]);
+        console.log(typeof testAC3[testAC4]);
+
+
+        //  30. ПЕРЕДАЧА ПО ССЫЛКЕ 
+        let arrAD1 = [1, 2, 3];
+        let arrAD2 = arrAD1;
+        arrAD1[0] = 'a';
+        console.log(arrAD2);
+
+        let arrAD3 = [1, 2, 3];
+        let arrAD4 = arrAD3;
+        arrAD3[0] = 'a';
+        arrAD4[1] = 'b';
+        console.log(arrAD3);
+
+        let arrAD5 = [1, 2, 3];
+        let arrAD6 = arrAD5;
+        arrAD5[0] = 'a';
+        arrAD6[0] = 'b';
+        console.log(arrAD6);
+
+
+        //  31. КОНСТАНТЫ 
+        const arrAE1 = [1, 2, 3, 4, 5];
+        const resAE1 = arrAE1[1] + arrAE1[2];
+        console.log(resAE1);
+
+
+        //  32. ПОИСК ОШИБОК (объекты) 
+        let objAF1 = {x: 1, y: 2, z: 3};
+        console.log(objAF1['x']);
+
+        let objAF2 = {x: 1, y: 2, z: 3};
+        let keyAF2 = 'x';
+        console.log(objAF2[keyAF2]);
+
+        let objAF3 = {x: 1, y: 2, z: 3};
+        let sumAF3 = objAF3['x'] + objAF3['y'] + objAF3['z'];
+        console.log(sumAF3);
+
+        let objAF4 = {x: 1, y: 2, z: 3};
+        console.log(Object.keys(objAF4).length);
+    </script>
+</body>
+</html>

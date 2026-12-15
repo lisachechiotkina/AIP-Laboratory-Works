@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>Лаба 3 — Часть 2</title>
+	<link rel="stylesheet" href="laba3_chast2.css">
+</head>
+<body>
+
+	<h2>1. Соседний селектор</h2>
+	<div class="task1">
+		<ul>
+			<li>1</li>
+			<li>2</li>
+			<li>3</li>
+			<li>4</li>
+			<li id="elem">5</li>
+			<li>6</li>
+			<li>7</li>
+			<li>8</li>
+			<li>9</li>
+		</ul>
+	</div>
+
+	<div class="task2">
+		<ul>
+			<li>1</li>
+			<li class="elem">2</li>
+			<li>3</li>
+			<li>4</li>
+			<li class="elem">5</li>
+			<li>6</li>
+			<li>7</li>
+			<li class="elem">8</li>
+			<li>9</li>
+		</ul>
+	</div>
+
+    <h2>2. Родственный селектор</h2>
+<div class="task3">
+	<ul>
+		<li>1</li>
+		<li>2</li>
+		<li>3</li>
+		<li>4</li>
+		<li id="elem">5</li>
+		<li>6</li>
+		<li>7</li>
+		<li>8</li>
+		<li>9</li>
+	</ul>
+</div>
+
+<h2>3. Универсальный селектор</h2>
+<div class="task4">
+	<main>
+		<p>---</p>
+		<p>---</p>
+
+		<div>
+			<p>+++</p>
+			<p>+++</p>
+		</div>
+		<section>
+			<p>+++</p>
+			<p>+++</p>
+		</section>
+	</main>
+</div>
+
+<h2>4. Селекторы атрибутов</h2>
+<div class="task5">
+	<p title="hello">hello</p>
+	<p title="hello world">hello world</p>
+	<p title="world hello">world hello</p>
+	<p title="world">world</p>
+	<p class="top-one">top-one</p>
+	<p class="top-two">top-two</p>
+	<p class="other">other</p>
+	<a href="http://example.com">http://</a>
+	<a href="https://code.mu">https://</a>
+	<a href="file.html">file.html</a>
+</div>
+
+<h2>5. Состояния ссылок</h2>
+<div class="task6">
+	<a href="#">link</a>
+</div>
+
+<h2>6. Обычное использование состояния ссылок </h2>
+<div class="task7">
+	<a href="#">link</a>
+</div>
+
+<h2>7. Сложные селекторы с состояниями ссылок</h2>
+<div class="task8">
+	<div id="test">
+		<a href="#">link 1</a>
+		<a href="#">link 2</a>
+		<a href="#">link 3</a>
+	</div>
+</div>
+
+<h2>8. Ссылка с классом</h2>
+<div class="task9">
+	<a href="#" class="zzz">link</a>
+</div>
+
+<div class="task10">
+	<div id="block">
+		<a href="#" class="zzz">link</a>
+	</div>
+</div>
+
+<div class="task11">
+	<div class="block">
+		<a href="#" class="zzz">link</a>
+	</div>
+</div>
+
+<h2>9. Выборка концевых элементов</h2>
+<div class="task12">
+	<ul>
+		<li>1</li>
+		<li>2</li>
+		<li>3</li>
+		<li>4</li>
+		<li>5</li>
+	</ul>
+	<ul>
+		<li>1</li>
+		<li>2</li>
+		<li>3</li>
+		<li>4</li>
+		<li>5</li>
+	</ul>
+</div>
+
+<div class="task13">
+	<ul>
+		<li>1</li>
+		<li>2</li>
+		<li>3</li>
+		<li>4</li>
+		<li>5</li>
+	</ul>
+	<ul>
+		<li>1</li>
+		<li>2</li>
+		<li>3</li>
+		<li>4</li>
+		<li>5</li>
+	</ul>
+</div>
+
+<div class="task14">
+	<ul>
+		<li>1</li>
+		<li>2</li>
+		<li>3</li>
+		<li>4</li>
+		<li>5</li>
+	</ul>
+	<ul>
+		<li>1</li>
+		<li>2</li>
+		<li>3</li>
+		<li>4</li>
+		<li>5</li>
+	</ul>
+</div>
+
+<h2>10. Выборка по позиции элементов</h2>
+
+<div class="task15">
+	<ul>
+		<li>1</li>
+		<li>2</li>
+		<li>3</li>
+		<li>4</li>
+		<li>5</li>
+		<li>6</li>
+		<li>7</li>
+		<li>8</li>
+		<li>9</li>
+	</ul>
+	<ul>
+		<li>1</li>
+		<li>2</li>
+		<li>3</li>
+		<li>4</li>
+		<li>5</li>
+		<li>6</li>
+		<li>7</li>
+		<li>8</li>
+		<li>9</li>
+	</ul>
+</div>
+
+<div class="task16">
+	<ul>
+		<li>1</li>
+		<li>2</li>
+		<li>3</li>
+		<li>4</li>
+		<li>5</li>
+		<li>6</li>
+		<li>7</li>
+		<li>8</li>
+		<li>9</li>
+	</ul>
+	<ul>
+		<li>1</li>
+		<li>2</li>
+		<li>3</li>
+		<li>4</li>
+		<li>5</li>
+		<li>6</li>
+		<li>7</li>
+		<li>8</li>
+		<li>9</li>
+	</ul>
+</div>
+
+<div class="task17">
+	<ul>
+		<li>1</li>
+		<li>2</li>
+		<li>3</li>
+		<li>4</li>
+		<li>5</li>
+		<li>6</li>
+		<li>7</li>
+		<li>8</li>
+		<li>9</li>
+	</ul>
+	<ul>
+		<li>1</li>
+		<li>2</li>
+		<li>3</li>
+		<li>4</li>
+		<li>5</li>
+		<li>6</li>
+		<li>7</li>
+		<li>8</li>
+		<li>9</li>
+	</ul>
+</div>
+
+<div class="task18">
+	<ul>
+		<li>1</li>
+		<li>2</li>
+		<li>3</li>
+		<li>4</li>
+		<li>5</li>
+		<li>6</li>
+		<li>7</li>
+		<li>8</li>
+		<li>9</li>
+	</ul>
+	<ul>
+		<li>1</li>
+		<li>2</li>
+		<li>3</li>
+		<li>4</li>
+		<li>5</li>
+		<li>6</li>
+		<li>7</li>
+		<li>8</li>
+		<li>9</li>
+	</ul>
+</div>
+
+<h2>11. Выборка единственного потомка</h2>
+<div class="task19">
+	<ul>
+		<li>1</li>
+	</ul>
+	<ul>
+		<li>1</li>
+		<li>2</li>
+		<li>3</li>
+		<li>4</li>
+		<li>5</li>
+	</ul>
+</div>
+
+<h2>12. Выборка пустых элементов</h2>
+<div class="task20">
+	<ul>
+		<li>1</li>
+		<li>2</li>
+		<li>3</li>
+		<li></li>
+	</ul>
+</div>
+
+<h2>13. Выборка по позиции и типу элементов</h2>
+<div class="task21">
+	<div>
+		<h2>h2 — единственный</h2>
+		<p>абзац 1</p>
+		<p>абзац 2</p>
+	</div>
+	<div>
+		<h2>h2 — первый</h2>
+		<p>абзац</p>
+		<h2>h2 — второй</h2>
+		<p>абзац</p>
+		<h2>h2 — третий</h2>
+	</div>
+</div>
+
+<h2>14. Селектор отрицания</h2>
+
+<div class="task22">
+	<ul>
+		<li>1</li>
+		<li class="elem">2</li>
+		<li>3</li>
+		<li>4</li>
+		<li class="elem">5</li>
+		<li>6</li>
+		<li>7</li>
+		<li class="elem">8</li>
+		<li>9</li>
+	</ul>
+</div>
+
+<div class="task23">
+	<ul>
+		<li>1</li>
+		<li>2</li>
+		<li>3</li>
+		<li>4</li>
+		<li>5</li>
+		<li>6</li>
+		<li>7</li>
+		<li>8</li>
+		<li>9</li>
+	</ul>
+</div>
+
+<div class="task24">
+	<ul>
+		<li>1</li>
+		<li>2</li>
+		<li>3</li>
+		<li>4</li>
+		<li>5</li>
+		<li>6</li>
+		<li>7</li>
+		<li>8</li>
+		<li>9</li>
+	</ul>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>Лаба 6 — JavaScript</title>
+</head>
+<body>
+	<script>
+		// Задание №1: test > 10
+		let test1 = 15;
+		if (test1 > 10) {
+			console.log('+++');
+		} else {
+			console.log('---');
+		}
+
+		// Задание №2: test < 10
+		let test2 = 5;
+		if (test2 < 10) {
+			console.log('+++');
+		} else {
+			console.log('---');
+		}
+
+		// Задание №3: test >= 10
+		let test3 = 10;
+		if (test3 >= 10) {
+			console.log('+++');
+		} else {
+			console.log('---');
+		}
+
+		// Задание №4: test <= 10
+		let test4 = 10;
+		if (test4 <= 10) {
+			console.log('+++');
+		} else {
+			console.log('---');
+		}
+
+		// Задание №5: test равен 10
+		let test5 = 10;
+		if (test5 == 10) {
+			console.log('+++');
+		} else {
+			console.log('---');
+		}
+
+        // Задание №6: test не равен 10
+		let test6 = 5;
+		if (test6 != 10) {
+			console.log('+++');
+		} else {
+			console.log('---');
+		}
+
+        // Задание №7: какая переменная больше
+		let test7a = 3;
+		let test7b = 7;
+		if (test7b > test7a) {
+			console.log('+++ test7b больше');
+		} else {
+			console.log('--- test7a больше');
+		}
+
+		// Задание №8: равны ли переменные
+		let test8a = 10;
+		let test8b = 10;
+		if (test8a == test8b) {
+			console.log('+++ переменные равны');
+		} else {
+			console.log('--- переменные не равны');
+		}
+
+        // Задание №9: равны ли строки
+		let test9a = 'hello';
+		let test9b = 'world';
+		if (test9a == test9b) {
+			console.log('+++ строки равны');
+		} else {
+			console.log('--- строки не равны');
+		}
+
+        // Задание №10: строка и число
+		let test10a = '123';
+		let test10b = 123;
+		if (test10a == test10b) {
+			console.log('+++ равны');
+		} else {
+			console.log('--- не равны');
+		}
+
+        		// Задание №11: num > 0 и num < 5
+		let num11 = 3;
+		if (num11 > 0 && num11 < 5) {
+			console.log('+++');
+		} else {
+			console.log('---');
+		}
+
+		// Задание №12: num >= 10 и num <= 20
+		let num12 = 15;
+		if (num12 >= 10 && num12 <= 20) {
+			console.log('+++');
+		} else {
+			console.log('---');
+		}
+
+		// Задание №13: num1 <= 1 и num2 >= 3
+		let num13a = 1;
+		let num13b = 5;
+		if (num13a <= 1 && num13b >= 3) {
+			console.log('+++');
+		} else {
+			console.log('---');
+		}
+
+        // Задание №14: инвертирование условия
+		let num14a = 5;
+		let num14b = 7;
+		if ( !(num14a >= 0 || num14b <= 10) ) {
+			console.log('+++');
+		} else {
+			console.log('---');
+		}
+
+        // Задание №15: test === true
+		let test15 = true;
+		if (test15 === true) {
+			console.log('+++ test15 равен true');
+		} else {
+			console.log('--- test15 не равен true');
+		}
+
+		// Задание №16: test === false
+		let test16 = false;
+		if (test16 === false) {
+			console.log('+++ test16 равен false');
+		} else {
+			console.log('--- test16 не равен false');
+		}
+
+        // Задание №17: сокращённая форма
+		let test17 = true;
+		if (test17) {
+			console.log('+++ test17 истинно');
+		} else {
+			console.log('--- test17 ложно');
+		}
+
+        // Задание №18: test == false → !test
+		let test18 = true;
+		if (!test18) {
+			console.log('+++');
+		} else {
+			console.log('---');
+		}
+
+		// Задание №19: test != true → !test
+		let test19 = true;
+		if (!test19) {
+			console.log('+++');
+		} else {
+			console.log('---');
+		}
+
+		// Задание №20: test != false → test
+		let test20 = true;
+		if (test20) {
+			console.log('+++');
+		} else {
+			console.log('---');
+		}
+
+        		// Задание №21: test1 && test2
+		let t21a = true, t21b = true;
+		if (t21a && t21b) {
+			console.log('+++');
+		} else {
+			console.log('---');
+		}
+
+		// Задание №22: test1 && !test2
+		let t22a = true, t22b = true;
+		if (t22a && !t22b) {
+			console.log('+++');
+		} else {
+			console.log('---');
+		}
+
+		// Задание №23: !test1 && !test2
+		let t23a = true, t23b = true;
+		if (!t23a && !t23b) {
+			console.log('+++');
+		} else {
+			console.log('---');
+		}
+
+		// Задание №24: test1 && test2
+		let t24a = true, t24b = true;
+		if (t24a && t24b) {
+			console.log('+++');
+		} else {
+			console.log('---');
+		}
+
+		// Задание №25: test1 && test2 && test3
+		let t25a = true, t25b = true, t25c = true;
+		if (t25a && t25b && t25c) {
+			console.log('+++');
+		} else {
+			console.log('---');
+		}
+
+		// Задание №26: test1 || test2 && test3
+		let t26a = true, t26b = true, t26c = true;
+		if (t26a || t26b && t26c) {
+			console.log('+++');
+		} else {
+			console.log('---');
+		}
+
+		// Задание №27: test1 || !test2 && !test3
+		let t27a = true, t27b = true, t27c = true;
+		if (t27a || !t27b && !t27c) {
+			console.log('+++');
+		} else {
+			console.log('---');
+		}
+
+        // Задание №28: без else
+		let test28 = 10;
+		if (test28 == 10) {
+			console.log('yes');
+		}
+
+        // Задание №29: без фигурных скобок
+		let test29 = 5;
+		if (test29 > 0) console.log('+++'); else console.log('---');
+
+		// Задание №30: только if без else
+		let test30 = 5;
+		if (test30 > 0) console.log('+++');
+
+        // Задание №31: декада месяца
+		let day31 = 15;
+		if (day31 >= 1 && day31 <= 10) {
+			console.log('Первая декада');
+		} else if (day31 >= 11 && day31 <= 20) {
+			console.log('Вторая декада');
+		} else if (day31 >= 21 && day31 <= 31) {
+			console.log('Третья декада');
+		}
+
+		// Задание №32: декада месяца + проверка на ошибку
+		let day32 = 15;
+		if (day32 >= 1 && day32 <= 10) {
+			console.log('Первая декада');
+		} else if (day32 >= 11 && day32 <= 20) {
+			console.log('Вторая декада');
+		} else if (day32 >= 21 && day32 <= 31) {
+			console.log('Третья декада');
+		} else {
+			console.log('Ошибка: число должно быть от 1 до 31');
+		}
+
+        // Задание №33: вложенные if-else
+		let num33 = 45;
+		if (num33 >= 10 && num33 <= 99) {
+			// вычисляем сумму цифр
+			let first33 = Math.floor(num33 / 10);
+			let second33 = num33 % 10;
+			let sum33 = first33 + second33;
+
+			if (sum33 <= 9) {
+				console.log('Сумма цифр однозначна: ' + sum33);
+			} else {
+				console.log('Сумма цифр двузначна: ' + sum33);
+			}
+		} else {
+			console.log('Число не входит в диапазон от 10 до 99');
+		}
+
+        // Задание №34: switch-case
+		let lang34 = 'ru';
+
+		switch (lang34) {
+			case 'ru':
+				console.log('rus');
+			break;
+			case 'en':
+				console.log('eng');
+			break;
+			case 'de':
+				console.log('deu');
+			break;
+			default:
+				console.log('language not supported');
+			break;
+		}
+
+        // Задание №35: тернарный оператор
+		let num35 = 1;
+		let res35 = num35 >= 0 ? '1' : '2';
+		console.log(res35);
+
+        // Задание №36: a == b
+		let a36 = 2 * (3 - 1);
+		let b36 = 6 - 2;
+		console.log(a36 == b36);
+
+		// Задание №37: a > b
+		let a37 = 5 * (7 - 4);
+		let b37 = 1 + 2 + 7;
+		console.log(a37 > b37);
+
+		// Задание №38: a != b
+		let a38 = 2 ** 4;
+		let b38 = 4 ** 2;
+		console.log(a38 != b38);
+
+        // Задание №39: confirm — 18 лет?
+		let ok39 = confirm('Вам уже есть 18 лет?');
+
+		if (ok39) {
+			console.log('Добро пожаловать! Здесь контент для взрослых.');
+		} else {
+			console.log('Доступ запрещён: вам ещё нет 18 лет.');
+		}
+
+        // Задание №40: исправленная область видимости
+		let age40 = 17;
+		let adult40;
+
+		if (age40 >= 18) {
+			adult40 = true;
+		} else {
+			adult40 = false;
+		}
+
+		console.log(adult40);
+
+        // Задание №41: исправление области видимости
+		let age41 = 17;
+		let adult41;
+		if (age41 >= 18) {
+			adult41 = true;
+		} else {
+			adult41 = false;
+		}
+		console.log(adult41);
+
+		// Задание №42: исправление
+		let age42 = 17;
+		let adult42;
+		if (age42 >= 18) {
+			adult42 = true;
+		} else {
+			adult42 = false;
+		}
+		console.log(adult42);
+
+		// Задание №43: исправление
+		let age43 = 17;
+		let res43;
+		if (age43 >= 18) {
+			if (age43 <= 23) {
+				res43 = 'от 18 до 23';
+			} else {
+				res43 = 'больше 23';
+			}
+		} else {
+			res43 = 'меньше 18';
+		}
+		console.log(res43);
+
+		// Задание №44: исправление
+		let age44 = 19;
+		let res44;
+		if (age44 >= 18) {
+			if (age44 <= 23) {
+				res44 = 'от 18 до 23';
+			} else {
+				res44 = 'больше 23';
+			}
+		} else {
+			res44 = 'меньше 18';
+		}
+		console.log(res44);
+
+        // Задание №45: треть часа
+		let min45 = 25;
+
+		if (min45 >= 0 && min45 <= 19) {
+			console.log('1 треть');
+		}
+
+		if (min45 >= 20 && min45 <= 39) {
+			console.log('2 треть');
+		}
+
+		if (min45 >= 40 && min45 <= 59) {
+			console.log('3 треть');
+		}
+
+    	// Задание №46: 3 элемента в массиве
+		let arr46 = [10, 20, 30];
+
+		if (arr46.length == 3) {
+			let sum46 = arr46[0] + arr46[1] + arr46[2];
+			console.log(sum46);
+		}
+
+        // Задание №47: строка начинается на 'a'
+		let str47 = 'apple';
+		if (str47[0] == 'a') {
+			console.log('строка начинается на a');
+		}
+
+		// Задание №48: строка заканчивается на 'x'
+		let str48 = 'box';
+		if (str48[str48.length - 1] == 'x') {
+			console.log('строка заканчивается на x');
+		}
+
+		// Задание №49: строка начинается на 'a' или 'b'
+		let str49 = 'banana';
+		if (str49[0] == 'a' || str49[0] == 'b') {
+			console.log('строка начинается на a или b');
+		}
+
+        // Задание №50: последняя цифра равна 0
+		let num50 = 1230;
+		let last50 = String(num50)[String(num50).length - 1];
+
+		if (last50 == 0) {
+			console.log('последняя цифра равна 0');
+		} else {
+			console.log('последняя цифра не равна 0');
+		}
+
+		// Задание №51: чётное или нечётное
+		let num51 = 1234;
+		let last51 = String(num51)[String(num51).length - 1];
+
+		if (last51 == 0 || last51 == 2 || last51 == 4 || last51 == 6 || last51 == 8) {
+			console.log('число чётное');
+		} else {
+			console.log('число нечётное');
+		}
+
+        // Задание №52: чётное или нечётное через %
+		let num52 = 8;
+
+		if (num52 % 2 === 0) {
+			console.log('число чётное');
+		} else {
+			console.log('число нечётное');
+		}
+
+		// Задание №53: делится ли на 3
+		let num53 = 9;
+
+		if (num53 % 3 === 0) {
+			console.log('число делится на 3 нацело');
+		} else {
+			console.log('число не делится на 3 нацело');
+		}
+
+         // Задание №54: исправленные версии
+		let num1x = 1;
+		let num2x = 2;
+		if (num1x + num2x === 3) console.log('+++ №1');
+
+		let num1y = '1';
+		let num2y = '2';
+		if (Number(num1y) + Number(num2y) === 3) console.log('+++ №3');
+
+		let num5 = 123;
+		if (String(num5)[0] === '1') console.log('+++ №6');
+
+		let num6 = 12;
+		if (String(num6).length === 2) console.log('+++ №8');
+
+		let num13 = '123033';
+		let sum13a = Number(num13[0]) + Number(num13[1]) + Number(num13[2]);
+		let sum13b = Number(num13[3]) + Number(num13[4]) + Number(num13[5]);
+		if (sum13a == sum13b) console.log('суммы равны №13');
+
+	</script>
+</body>
+</html>
